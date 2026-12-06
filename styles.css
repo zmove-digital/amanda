@@ -1697,24 +1697,24 @@ a.contact-value:hover {
   }
 
   .brand {
-    gap: 10px;
+    gap: 8px;
     flex: 1 1 auto;
     max-width: calc(100% - 56px);
+    min-width: 0;
     overflow: hidden;
   }
 
   .brand-logo-mark {
-    height: 42px;
+    height: 34px;
     width: auto;
     flex: 0 0 auto;
   }
 
   .brand-logo-name {
     display: block;
-    height: auto;
-    max-height: 56px;
+    height: 24px;
     width: auto;
-    max-width: 70%;
+    max-width: min(62vw, 250px);
     flex: 0 1 auto;
     min-width: 0;
   }
