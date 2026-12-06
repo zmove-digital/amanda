@@ -1336,6 +1336,17 @@ button::-moz-focus-inner {
   flex-wrap: wrap;
 }
 
+.cta-portrait {
+  margin: 40px 0 0;
+  position: relative;
+  max-width: 440px;
+}
+
+.cta-portrait-frame {
+  border-radius: 16px;
+  aspect-ratio: 4 / 5;
+}
+
 .contact-card {
   background: var(--bg-white);
   border: 1px solid var(--line);
