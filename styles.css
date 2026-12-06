@@ -1401,6 +1401,25 @@ a.contact-value:hover {
   align-items: center;
   gap: 14px;
   margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-logo-mark {
+  display: block;
+  height: 56px;
+  width: auto;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+  opacity: 0.95;
+}
+
+.footer-logo-name {
+  display: block;
+  height: 52px;
+  width: auto;
+  max-width: min(360px, 100%);
+  filter: brightness(0) invert(1);
+  opacity: 0.96;
 }
 
 .brand-mark-sm {
