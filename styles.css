@@ -1388,6 +1388,25 @@ button::-moz-focus-inner {
   padding: 30px 32px 24px;
 }
 
+.cta-contact-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.contact-card-item {
+  padding: 24px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+}
+
+.contact-card-item .contact-value {
+  overflow-wrap: anywhere;
+}
+
 .contact-item {
   display: flex;
   align-items: flex-start;
@@ -1779,6 +1798,10 @@ a.contact-value:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .cta-contact-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .footer-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 40px;
@@ -1930,6 +1953,10 @@ a.contact-value:hover {
   }
 
   .contact-list-horizontal {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cta-contact-cards {
     grid-template-columns: minmax(0, 1fr);
   }
 
