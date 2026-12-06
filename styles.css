@@ -1663,16 +1663,25 @@ a.contact-value:hover {
 
   .brand {
     gap: 10px;
+    flex: 1 1 auto;
     max-width: calc(100% - 56px);
+    overflow: hidden;
   }
 
   .brand-logo-mark {
-    height: 40px;
+    height: 42px;
+    width: auto;
+    flex: 0 0 auto;
   }
 
   .brand-logo-name {
-    height: 28px;
-    max-width: 52vw;
+    display: block;
+    height: auto;
+    max-height: 56px;
+    width: auto;
+    max-width: 70%;
+    flex: 0 1 auto;
+    min-width: 0;
   }
 
   .container {
