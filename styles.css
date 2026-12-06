@@ -965,6 +965,19 @@ button::-moz-focus-inner {
   margin-top: 2px;
 }
 
+.space-address-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: #b9cabb;
+  text-underline-offset: 3px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.space-address-link:hover {
+  color: var(--primary-dark);
+  text-decoration-color: var(--primary-dark);
+}
+
 .space-gallery {
   display: grid;
   grid-template-columns: 1fr 0.72fr;
