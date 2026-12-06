@@ -1712,11 +1712,13 @@ a.contact-value:hover {
 
   .brand-logo-name {
     display: block;
-    height: 24px;
+    height: 32px;
     width: auto;
-    max-width: min(62vw, 250px);
+    min-width: 50%;
+    max-width: calc(100% - 42px);
     flex: 0 1 auto;
-    min-width: 0;
+    object-fit: contain;
+    object-position: left center;
   }
 
   .container {
