@@ -269,7 +269,8 @@ button::-moz-focus-inner {
   align-items: center;
   gap: 14px;
   text-decoration: none;
-  flex-shrink: 0;
+  flex-shrink: 1;
+  min-width: 0;
   position: relative;
   z-index: 5;
 }
@@ -279,13 +280,16 @@ button::-moz-focus-inner {
   height: 54px;
   width: auto;
   flex-shrink: 0;
+  object-fit: contain;
 }
 
 .brand-logo-name {
   display: block;
-  height: 46px;
+  height: 58px;
   width: auto;
-  max-width: min(320px, 52vw);
+  max-width: min(420px, 52vw);
+  min-width: 0;
+  object-fit: contain;
 }
 
 .brand-mark {
@@ -1659,15 +1663,16 @@ a.contact-value:hover {
 
   .brand {
     gap: 10px;
+    max-width: calc(100% - 56px);
   }
 
   .brand-logo-mark {
-    height: 44px;
+    height: 40px;
   }
 
   .brand-logo-name {
-    height: 36px;
-    max-width: 58vw;
+    height: 28px;
+    max-width: 52vw;
   }
 
   .container {
