@@ -1307,6 +1307,14 @@ button::-moz-focus-inner {
   align-items: start;
 }
 
+.cta-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 56px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
 .cta-copy h2 {
   font-family: var(--serif);
   font-size: clamp(32px, 4.6vw, 50px);
@@ -1337,9 +1345,11 @@ button::-moz-focus-inner {
 }
 
 .cta-portrait {
-  margin: 40px 0 0;
+  margin: 0;
   position: relative;
-  max-width: 440px;
+  max-width: 460px;
+  justify-self: end;
+  width: 100%;
 }
 
 .cta-portrait-frame {
@@ -1359,6 +1369,21 @@ button::-moz-focus-inner {
   display: flex;
   flex-direction: column;
   gap: 24px;
+}
+
+.contact-list-horizontal {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 28px;
+  align-items: start;
+}
+
+.contact-list-horizontal .contact-item {
+  min-width: 0;
+}
+
+.cta-contact-card {
+  padding: 30px 32px 24px;
 }
 
 .contact-item {
@@ -1732,6 +1757,20 @@ a.contact-value:hover {
     gap: 40px;
   }
 
+  .cta-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .cta-portrait {
+    max-width: 520px;
+    justify-self: start;
+  }
+
+  .contact-list-horizontal {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .footer-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 40px;
@@ -1880,6 +1919,10 @@ a.contact-value:hover {
 
   .contact-card {
     padding: 28px 24px;
+  }
+
+  .contact-list-horizontal {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .footer-grid {
