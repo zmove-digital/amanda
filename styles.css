@@ -561,11 +561,11 @@ button::-moz-focus-inner {
   left: -28px;
   bottom: 44px;
   background: var(--primary);
-  padding: 20px 28px 20px 24px;
-  border-radius: 10px;
+  padding: 12px 20px 12px 18px;
+  border-radius: 8px;
   box-shadow: 0 10px 32px rgba(47, 58, 52, 0.16);
   border: 1px solid rgba(255, 255, 255, 0.18);
-  min-width: 240px;
+  min-width: 200px;
   color: #fff;
 }
 
@@ -573,8 +573,8 @@ button::-moz-focus-inner {
   content: "";
   position: absolute;
   left: 0;
-  top: 16px;
-  bottom: 16px;
+  top: 12px;
+  bottom: 12px;
   width: 3px;
   background: rgba(255, 255, 255, 0.55);
   border-radius: 2px;
@@ -582,15 +582,17 @@ button::-moz-focus-inner {
 
 .portrait-note-name {
   font-family: var(--serif);
-  font-size: 20px;
+  font-size: 18px;
+  line-height: 1.25;
   color: #fff;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .portrait-note-crp {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.88);
-  letter-spacing: 0.02em;
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 0.01em;
 }
 
 .scroll-hint {
@@ -732,20 +734,20 @@ button::-moz-focus-inner {
   bottom: 40px;
   background: var(--primary);
   color: #fff;
-  padding: 20px 28px 20px 24px;
-  border-radius: 10px;
+  padding: 12px 20px 12px 18px;
+  border-radius: 8px;
   text-align: left;
   box-shadow: 0 10px 32px rgba(47, 58, 52, 0.16);
   border: 1px solid rgba(255, 255, 255, 0.18);
-  min-width: 170px;
+  min-width: 190px;
 }
 
 .about-badge::before {
   content: "";
   position: absolute;
   left: 0;
-  top: 16px;
-  bottom: 16px;
+  top: 12px;
+  bottom: 12px;
   width: 3px;
   background: rgba(255, 255, 255, 0.55);
   border-radius: 2px;
@@ -1468,6 +1470,12 @@ a.contact-value:hover {
   flex-wrap: wrap;
 }
 
+.footer-brand-link {
+  text-decoration: none;
+  color: inherit;
+  display: inline-flex;
+}
+
 .footer-logo-mark {
   display: block;
   height: 56px;
@@ -1873,8 +1881,8 @@ a.contact-value:hover {
   .about-badge {
     right: 16px;
     bottom: -16px;
-    padding: 18px 22px;
-    min-width: 130px;
+    padding: 10px 16px 10px 14px;
+    min-width: 0;
   }
 
   .steps-grid {
