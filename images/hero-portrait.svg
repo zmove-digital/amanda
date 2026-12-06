@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Espaco para foto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#D9D3CB"/>
+      <stop offset="100%" stop-color="#C8CFC8"/>
+    </linearGradient>
+    <linearGradient id="soft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FAF7F3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="380" rx="260" ry="280" fill="#C2CBC4" opacity="0.55"/>
+  <ellipse cx="400" cy="880" rx="360" ry="180" fill="#BFC9C1" opacity="0.6"/>
+  <circle cx="400" cy="360" r="120" fill="#B7C3BA"/>
+  <ellipse cx="400" cy="760" rx="240" ry="300" fill="#B7C3BA"/>
+  <rect width="800" height="1000" fill="url(#soft)"/>
+  <g fill="#6F7C74" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="400" y="900" font-size="30" font-style="italic">Sua foto aqui</text>
+    <text x="400" y="940" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#7A8680" letter-spacing="2">RECOMENDADO: 800 x 1000 px</text>
+  </g>
+  <g transform="translate(400 470)" fill="none" stroke="#8A9690" stroke-width="2">
+    <circle cx="0" cy="-40" r="46"/>
+    <path d="M-78 90c0-44 35-70 78-70s78 26 78 70" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Espaco para foto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#DAD6CF"/>
+      <stop offset="100%" stop-color="#C9D2CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="420" cy="420" rx="280" ry="300" fill="#C4CCC6" opacity="0.6"/>
+  <circle cx="400" cy="370" r="115" fill="#B5C1B9"/>
+  <ellipse cx="400" cy="770" rx="235" ry="290" fill="#B5C1B9"/>
+  <rect x="60" y="60" width="680" height="880" rx="8" fill="none" stroke="#B8C3BC" stroke-width="1.5"/>
+  <g fill="#6F7C74" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="400" y="900" font-size="30" font-style="italic">Foto profissional</text>
+    <text x="400" y="940" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#7A8680" letter-spacing="2">RECOMENDADO: 800 x 1000 px</text>
+  </g>
+  <g transform="translate(400 480)" fill="none" stroke="#8A9690" stroke-width="2">
+    <circle cx="0" cy="-40" r="46"/>
+    <path d="M-78 90c0-44 35-70 78-70s78 26 78 70" stroke-linecap="round"/>
+  </g>
+</svg>

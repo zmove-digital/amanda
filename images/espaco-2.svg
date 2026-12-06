@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1067" viewBox="0 0 800 1067" role="img" aria-label="Espaco para foto do consultorio">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#D8D4CC"/>
+      <stop offset="100%" stop-color="#C4CEC7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#g)"/>
+  <rect x="90" y="160" width="260" height="700" rx="4" fill="#C2CBC5" opacity="0.55"/>
+  <rect x="400" y="260" width="300" height="420" rx="4" fill="#CAD3CC" opacity="0.6"/>
+  <ellipse cx="560" cy="800" rx="150" ry="110" fill="#BFC9C2" opacity="0.5"/>
+  <g fill="#6A7771" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="400" y="555" font-size="36" font-style="italic">Detalhe do espaco</text>
+    <text x="400" y="598" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#7A8680" letter-spacing="2">RECOMENDADO: 800 x 1067 px</text>
+  </g>
+</svg>
