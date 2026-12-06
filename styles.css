@@ -528,11 +528,12 @@ button::-moz-focus-inner {
   object-fit: cover;
   display: block;
   filter: saturate(0.2) sepia(0.1) brightness(0.98);
-  transition: transform 1.4s ease;
+  transition: transform 1.4s ease, filter 0.8s ease;
 }
 
 .portrait-frame:hover .portrait-img {
   transform: scale(1.015);
+  filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
 }
 
 .portrait-note {
@@ -694,6 +695,12 @@ button::-moz-focus-inner {
   object-fit: cover;
   display: block;
   filter: saturate(0.15) sepia(0.08) brightness(0.99);
+  transition: transform 1.4s ease, filter 0.8s ease;
+}
+
+.about-photo-frame:hover .about-photo {
+  transform: scale(1.015);
+  filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
 }
 
 .about-badge {
@@ -998,11 +1005,12 @@ button::-moz-focus-inner {
   object-fit: cover;
   display: block;
   filter: saturate(0.2) sepia(0.06) brightness(0.99);
-  transition: transform 1.2s ease;
+  transition: transform 1.2s ease, filter 0.8s ease;
 }
 
 .space-photo:hover img {
   transform: scale(1.02);
+  filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
 }
 
 .space-photo-a {
