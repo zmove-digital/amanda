@@ -1074,12 +1074,16 @@ button::-moz-focus-inner {
   margin: 0;
   position: sticky;
   top: 104px;
+  /* allow floating badge to overlap like other photos */
+}
+
+.testimonial-portrait .about-photo-frame {
+  border-radius: 16px;
 }
 
 .testimonial-portrait-frame {
   border-radius: 16px;
   aspect-ratio: 4 / 5;
-  position: relative;
 }
 
 .testimonials-content .testimonials-grid {
