@@ -1764,10 +1764,6 @@ a.contact-value:hover {
     min-width: 130px;
   }
 
-  .about-badge-main {
-    font-size: 22px;
-  }
-
   .steps-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
