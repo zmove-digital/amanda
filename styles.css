@@ -1701,7 +1701,8 @@ a.contact-value:hover {
   }
 
   .testimonial-portrait {
-    position: static;
+    position: relative;
+    top: auto;
     max-width: 520px;
     margin-inline: auto;
   }
