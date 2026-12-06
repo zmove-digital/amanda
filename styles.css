@@ -520,6 +520,7 @@ button::-moz-focus-inner {
   background: #DDD6CE;
   aspect-ratio: 4 / 5;
   box-shadow: var(--shadow);
+  cursor: pointer;
 }
 
 .portrait-img {
@@ -531,7 +532,8 @@ button::-moz-focus-inner {
   transition: transform 1.4s ease, filter 0.8s ease;
 }
 
-.portrait-frame:hover .portrait-img {
+.portrait-frame:hover .portrait-img,
+.portrait-frame.is-color .portrait-img {
   transform: scale(1.015);
   filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
 }
@@ -687,6 +689,7 @@ button::-moz-focus-inner {
   overflow: hidden;
   background: #DDD6CE;
   aspect-ratio: 4 / 5;
+  cursor: pointer;
 }
 
 .about-photo {
@@ -698,7 +701,8 @@ button::-moz-focus-inner {
   transition: transform 1.4s ease, filter 0.8s ease;
 }
 
-.about-photo-frame:hover .about-photo {
+.about-photo-frame:hover .about-photo,
+.about-photo-frame.is-color .about-photo {
   transform: scale(1.015);
   filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
 }
@@ -997,6 +1001,7 @@ button::-moz-focus-inner {
   border-radius: var(--radius);
   overflow: hidden;
   background: #DDD6CE;
+  cursor: pointer;
 }
 
 .space-photo img {
@@ -1008,7 +1013,8 @@ button::-moz-focus-inner {
   transition: transform 1.2s ease, filter 0.8s ease;
 }
 
-.space-photo:hover img {
+.space-photo:hover img,
+.space-photo.is-color img {
   transform: scale(1.02);
   filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
 }

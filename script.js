@@ -99,6 +99,14 @@
     });
   });
 
+  // Photo color effect on tap/click (especially helpful on mobile)
+  const photoFrames = document.querySelectorAll('.portrait-frame, .about-photo-frame, .space-photo');
+  photoFrames.forEach((frame) => {
+    frame.addEventListener('click', () => {
+      frame.classList.toggle('is-color');
+    });
+  });
+
   // Subtle reveal on scroll (respects reduced motion)
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const revealTargets = document.querySelectorAll(
