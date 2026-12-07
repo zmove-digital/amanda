@@ -1897,10 +1897,10 @@ a.contact-value:hover {
 
   .hero-banner-inner {
     position: absolute;
-    left: 20px;
-    right: 20px;
+    left: 16px;
+    right: 16px;
     top: auto;
-    bottom: 20px;
+    bottom: 14px;
     transform: none;
     margin: 0;
     max-width: none;
@@ -1909,20 +1909,22 @@ a.contact-value:hover {
   }
 
   .hero-eyebrow {
-    margin-bottom: 12px;
-    font-size: 11px;
+    margin-bottom: 8px;
+    font-size: 10px;
+    letter-spacing: 0.1em;
   }
 
   .hero.hero-banner h1 {
-    font-size: clamp(28px, 7.6vw, 40px);
-    line-height: 1.12;
-    margin-bottom: 16px;
-    max-width: 100%;
+    font-size: clamp(22px, 6.2vw, 30px);
+    line-height: 1.15;
+    margin-bottom: 12px;
+    max-width: 92%;
+    text-wrap: balance;
   }
 
   .hero h1 {
-    font-size: clamp(28px, 7.6vw, 40px);
-    margin-bottom: 16px;
+    font-size: clamp(22px, 6.2vw, 30px);
+    margin-bottom: 12px;
   }
 
   .hero-lead {
@@ -1936,29 +1938,37 @@ a.contact-value:hover {
 
   .hero-actions {
     flex-direction: column;
-    align-items: stretch;
-    gap: 10px;
+    align-items: flex-start;
+    gap: 8px;
   }
 
   .hero-actions .btn {
     justify-content: center;
-    min-height: 48px;
-    padding: 12px 20px;
-    font-size: 14px;
+    min-height: 40px;
+    padding: 10px 14px;
+    font-size: 12px;
   }
 
   .hero.hero-banner .hero-actions .btn-primary {
     align-self: flex-start;
     width: auto;
-    min-height: 40px;
-    padding: 10px 14px;
-    font-size: 12px;
-    gap: 8px;
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: 11px;
+    gap: 7px;
   }
 
   .hero.hero-banner .hero-actions .btn-primary .icon {
-    width: 15px;
-    height: 15px;
+    width: 14px;
+    height: 14px;
+  }
+
+  .hero.hero-banner .hero-actions .btn-outline {
+    align-self: flex-start;
+    width: auto;
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: 11px;
   }
 
   .scroll-hint-banner {
