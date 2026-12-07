@@ -1851,10 +1851,10 @@ a.contact-value:hover {
 
   .brand-logo-name {
     display: block;
-    height: 54px;
+    height: 64px;
     width: auto;
-    min-width: 58%;
-    max-width: calc(100% - 38px);
+    min-width: 60%;
+    max-width: calc(100% - 34px);
     flex: 0 1 auto;
     object-fit: contain;
     object-position: left center;
