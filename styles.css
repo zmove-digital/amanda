@@ -1936,7 +1936,7 @@ a.contact-value:hover {
 
   .hero-actions {
     flex-direction: column;
-    align-items: stretch;
+    align-items: flex-start;
     gap: 10px;
   }
 
@@ -1945,6 +1945,19 @@ a.contact-value:hover {
     min-height: 48px;
     padding: 12px 20px;
     font-size: 14px;
+  }
+
+  .hero.hero-banner .hero-actions .btn-primary {
+    width: auto;
+    min-height: 40px;
+    padding: 10px 14px;
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .hero.hero-banner .hero-actions .btn-primary .icon {
+    width: 15px;
+    height: 15px;
   }
 
   .scroll-hint-banner {
