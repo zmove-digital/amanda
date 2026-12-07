@@ -76,8 +76,11 @@
       if (!target) return;
 
       e.preventDefault();
-      const top = target.getBoundingClientRect().top + window.scrollY - headerOffset();
       const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isTopTarget = targetId === '#topo' || target === header || target === document.body;
+      const top = isTopTarget
+        ? 0
+        : target.getBoundingClientRect().top + window.scrollY - headerOffset();
       window.scrollTo({
         top: Math.max(top, 0),
         behavior: prefersReduced ? 'auto' : 'smooth'
