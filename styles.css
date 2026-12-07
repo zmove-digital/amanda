@@ -420,48 +420,45 @@ button::-moz-focus-inner {
 .hero.hero-banner {
   width: 100%;
   max-width: 100%;
-  min-height: clamp(430px, calc(100vw * 1130 / 1920), 1130px);
-  display: flex;
-  align-items: flex-end;
-  padding-top: calc(84px + 56px);
-  padding-bottom: 56px;
-  padding-left: 0;
-  padding-right: 0;
+  min-height: 0;
+  display: block;
+  padding: 84px 0 0;
   background: #6F7A70;
 }
 
 .hero-media {
-  position: absolute;
-  inset: 0;
+  position: relative;
   z-index: 0;
+  width: 100%;
 }
 
 .hero-media-img {
-  position: absolute;
-  inset: 0;
+  position: relative;
   width: 100%;
-  height: 100%;
+  height: auto;
   min-width: 100%;
-  object-fit: cover;
-  object-position: center 24%;
+  object-fit: contain;
+  object-position: center center;
   display: block;
-  filter: saturate(0.72) brightness(0.82) contrast(1.02);
+  filter: saturate(0.72) brightness(0.84) contrast(1.02);
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(32, 36, 33, 0.62) 0%, rgba(32, 36, 33, 0.42) 34%, rgba(32, 36, 33, 0.16) 68%, rgba(32, 36, 33, 0.10) 100%),
-    linear-gradient(180deg, rgba(26, 30, 27, 0.20) 0%, rgba(26, 30, 27, 0.08) 35%, rgba(26, 30, 27, 0.46) 100%);
+    linear-gradient(90deg, rgba(32, 36, 33, 0.60) 0%, rgba(32, 36, 33, 0.40) 32%, rgba(32, 36, 33, 0.14) 64%, rgba(32, 36, 33, 0.08) 100%),
+    linear-gradient(180deg, rgba(26, 30, 27, 0.18) 0%, rgba(26, 30, 27, 0.06) 35%, rgba(26, 30, 27, 0.44) 100%);
 }
 
 .hero-banner-inner {
-  position: relative;
+  position: absolute;
+  left: max(28px, calc((100vw - 1220px) / 2 + 28px));
+  right: 28px;
+  bottom: 72px;
   z-index: 1;
   max-width: 760px;
-  margin-left: max(28px, calc((100vw - 1220px) / 2 + 28px));
-  margin-right: auto;
+  margin: 0;
   padding: 0;
   color: #fff;
 }
@@ -1877,15 +1874,17 @@ a.contact-value:hover {
   }
 
   .hero.hero-banner {
-    min-height: 118vw;
-    padding-top: calc(84px + 28px);
-    padding-bottom: 34px;
-    align-items: flex-end;
+    min-height: 0;
+    padding-top: 84px;
+    padding-bottom: 0;
   }
 
   .hero-media-img {
-    object-position: 70% 22%;
-    filter: saturate(0.68) brightness(0.74) contrast(1.02);
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center center;
+    filter: saturate(0.72) brightness(0.84) contrast(1.02);
   }
 
   .hero-overlay {
@@ -1895,9 +1894,21 @@ a.contact-value:hover {
   }
 
   .hero-banner-inner {
-    margin-left: 20px;
-    margin-right: 20px;
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    margin: 0;
     max-width: none;
+    padding: 22px 20px 30px;
+    background: linear-gradient(180deg, #5E6A61 0%, #6A766D 100%);
+  }
+
+  .scroll-hint-banner {
+    position: static;
+    transform: none;
+    margin: 0 20px 10px;
+    color: rgba(255,255,255,0.9);
   }
 
   .hero.hero-banner h1 {
@@ -1950,7 +1961,7 @@ a.contact-value:hover {
     display: none;
   }
   .scroll-hint-banner {
-    display: inline-flex;
+    display: none;
   }
 
   .cards-grid {
