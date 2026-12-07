@@ -1899,7 +1899,9 @@ a.contact-value:hover {
     position: absolute;
     left: 20px;
     right: 20px;
+    top: auto;
     bottom: 20px;
+    transform: none;
     margin: 0;
     max-width: none;
     padding: 0;
