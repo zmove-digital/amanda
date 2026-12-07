@@ -455,7 +455,9 @@ button::-moz-focus-inner {
   position: absolute;
   left: max(28px, calc((100vw - 1220px) / 2 + 28px));
   right: 28px;
-  bottom: 72px;
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-42%);
   z-index: 1;
   max-width: 760px;
   margin: 0;
