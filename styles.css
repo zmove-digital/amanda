@@ -738,14 +738,13 @@ button::-moz-focus-inner {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: saturate(0.15) sepia(0.08) brightness(0.99);
-  transition: transform 1.4s ease, filter 0.8s ease;
+  filter: none;
+  transition: transform 0.8s ease;
 }
 
 .about-photo-frame:hover .about-photo,
 .about-photo-frame.is-color .about-photo {
-  transform: scale(1.015);
-  filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
+  transform: scale(1.03);
 }
 
 .about-badge {
@@ -1063,14 +1062,13 @@ button::-moz-focus-inner {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: saturate(0.2) sepia(0.06) brightness(0.99);
-  transition: transform 1.2s ease, filter 0.8s ease;
+  filter: none;
+  transition: transform 0.8s ease;
 }
 
 .space-photo:hover img,
 .space-photo.is-color img {
-  transform: scale(1.02);
-  filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
+  transform: scale(1.03);
 }
 
 .space-photo-a {
