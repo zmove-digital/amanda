@@ -1884,42 +1884,41 @@ a.contact-value:hover {
     height: auto;
     object-fit: contain;
     object-position: center center;
-    filter: saturate(0.72) brightness(0.84) contrast(1.02);
+    filter: saturate(0.72) brightness(0.78) contrast(1.02);
   }
 
   .hero-overlay {
     background:
-      linear-gradient(180deg, rgba(24, 28, 25, 0.28) 0%, rgba(24, 28, 25, 0.18) 28%, rgba(24, 28, 25, 0.62) 72%, rgba(24, 28, 25, 0.78) 100%),
-      linear-gradient(90deg, rgba(24, 28, 25, 0.50) 0%, rgba(24, 28, 25, 0.22) 55%, rgba(24, 28, 25, 0.12) 100%);
+      linear-gradient(180deg, rgba(24, 28, 25, 0.10) 0%, rgba(24, 28, 25, 0.08) 30%, rgba(24, 28, 25, 0.46) 68%, rgba(24, 28, 25, 0.72) 100%),
+      linear-gradient(90deg, rgba(24, 28, 25, 0.42) 0%, rgba(24, 28, 25, 0.18) 52%, rgba(24, 28, 25, 0.08) 100%);
   }
 
   .hero-banner-inner {
-    position: relative;
-    left: auto;
-    right: auto;
-    bottom: auto;
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
     margin: 0;
     max-width: none;
-    padding: 22px 20px 30px;
-    background: linear-gradient(180deg, #5E6A61 0%, #6A766D 100%);
+    padding: 0;
+    background: none;
   }
 
-  .scroll-hint-banner {
-    position: static;
-    transform: none;
-    margin: 0 20px 10px;
-    color: rgba(255,255,255,0.9);
+  .hero-eyebrow {
+    margin-bottom: 12px;
+    font-size: 11px;
   }
 
   .hero.hero-banner h1 {
-    font-size: clamp(34px, 8.8vw, 48px);
-    margin-bottom: 20px;
+    font-size: clamp(28px, 7.6vw, 40px);
+    line-height: 1.12;
+    margin-bottom: 16px;
     max-width: 100%;
   }
 
   .hero h1 {
-    font-size: clamp(34px, 9vw, 48px);
-    margin-bottom: 22px;
+    font-size: clamp(28px, 7.6vw, 40px);
+    margin-bottom: 16px;
   }
 
   .hero-lead {
@@ -1928,19 +1927,24 @@ a.contact-value:hover {
   }
 
   .hero.hero-banner .hero-lead {
-    font-size: 16px;
-    line-height: 1.75;
-    margin-bottom: 28px;
-    max-width: 100%;
+    display: none;
   }
 
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
+    gap: 10px;
   }
 
   .hero-actions .btn {
     justify-content: center;
+    min-height: 48px;
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  .scroll-hint-banner {
+    display: none;
   }
 
   .portrait-frame {
