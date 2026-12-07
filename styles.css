@@ -1838,9 +1838,9 @@ a.contact-value:hover {
   .brand {
     gap: 8px;
     flex: 1 1 auto;
-    max-width: calc(100% - 56px);
+    max-width: calc(100% - 52px);
     min-width: 0;
-    overflow: hidden;
+    overflow: visible;
   }
 
   .brand-logo-mark {
@@ -1851,10 +1851,10 @@ a.contact-value:hover {
 
   .brand-logo-name {
     display: block;
-    height: 32px;
+    height: 54px;
     width: auto;
-    min-width: 50%;
-    max-width: calc(100% - 42px);
+    min-width: 58%;
+    max-width: calc(100% - 38px);
     flex: 0 1 auto;
     object-fit: contain;
     object-position: left center;
