@@ -1936,7 +1936,7 @@ a.contact-value:hover {
 
   .hero-actions {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 10px;
   }
 
@@ -1948,6 +1948,7 @@ a.contact-value:hover {
   }
 
   .hero.hero-banner .hero-actions .btn-primary {
+    align-self: flex-start;
     width: auto;
     min-height: 40px;
     padding: 10px 14px;
