@@ -576,6 +576,16 @@ button::-moz-focus-inner {
   filter: saturate(1.06) sepia(0) brightness(1) contrast(1.02);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .portrait-img {
+    transition: none;
+  }
+  .portrait-frame:hover .portrait-img,
+  .portrait-frame.is-color .portrait-img {
+    transform: none;
+  }
+}
+
 .portrait-note {
   position: absolute;
   left: -28px;
@@ -668,13 +678,20 @@ button::-moz-focus-inner {
   padding: 36px 32px 32px;
   border-radius: var(--radius);
   border: 1px solid var(--line);
-  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  overflow: hidden;
+  transition: transform 250ms ease-out, box-shadow 250ms ease-out;
 }
 
 .service-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-soft);
-  border-color: #D5DDD7;
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  border-color: var(--primary-dark);
+}
+
+.service-card:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  border-color: var(--primary-dark);
 }
 
 .card-icon {
@@ -745,6 +762,16 @@ button::-moz-focus-inner {
 .about-photo-frame:hover .about-photo,
 .about-photo-frame.is-color .about-photo {
   transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-photo {
+    transition: none;
+  }
+  .about-photo-frame:hover .about-photo,
+  .about-photo-frame.is-color .about-photo {
+    transform: none;
+  }
 }
 
 .about-badge {
@@ -1071,6 +1098,16 @@ button::-moz-focus-inner {
   transform: scale(1.03);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .space-photo img {
+    transition: none;
+  }
+  .space-photo:hover img,
+  .space-photo.is-color img {
+    transform: none;
+  }
+}
+
 .space-photo-a {
   aspect-ratio: 4 / 5;
 }
@@ -1124,6 +1161,15 @@ button::-moz-focus-inner {
   padding: 32px 30px;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  transition: transform 250ms ease-out, box-shadow 250ms ease-out;
+}
+
+.testimonial-card:hover,
+.testimonial-card:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  border-color: var(--primary-dark);
 }
 
 .testimonial-stars {
@@ -2106,5 +2152,18 @@ a.contact-value:hover {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+  /* Card lifts and scales */
+  .service-card:hover,
+  .service-card:focus-visible,
+  .testimonial-card:hover,
+  .testimonial-card:focus-visible {
+    transform: none !important;
+  }
+  /* Button transforms */
+  .btn-primary:hover,
+  .btn-primary:active,
+  .wa-float:hover {
+    transform: none !important;
   }
 }
