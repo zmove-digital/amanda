@@ -138,4 +138,199 @@
 
     revealTargets.forEach((el) => revealObserver.observe(el));
   }
+
+  // Contact Form - WhatsApp Integration
+  const contactForm = document.getElementById('contactForm');
+  if (contactForm) {
+    const WHATSAPP_NUMBER = '5551992592619';
+    const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+    const showError = (field, message) => {
+      const group = field.closest('.form-group');
+      if (group) {
+        group.classList.add('has-error');
+        const errorEl = group.querySelector('.form-error');
+        if (errorEl) errorEl.textContent = message;
+      }
+    };
+
+    const clearError = (field) => {
+      const group = field.closest('.form-group');
+      if (group) {
+        group.classList.remove('has-error');
+        const errorEl = group.querySelector('.form-error');
+        if (errorEl) errorEl.textContent = '';
+      }
+    };
+
+    const validateEmail = (email) => {
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return re.test(email);
+    };
+
+    const validatePhone = (phone) => {
+      // Remove non-digits
+      const digits = phone.replace(/\D/g, '');
+      // Check if it has DDD (2 digits) + 9 digits (mobile) or 8 digits (landline)
+      return digits.length >= 10 && digits.length <= 11;
+    };
+
+    const formatPhoneForWhatsApp = (phone) => {
+      // Return digits only for WhatsApp
+      return phone.replace(/\D/g, '');
+    };
+
+    const applyPhoneMask = (input) => {
+      let value = input.value.replace(/\D/g, '');
+      
+      if (value.length > 11) value = value.slice(0, 11);
+      
+      if (value.length > 2) {
+        // (DD) XXXXX-XXXX or (DD) XXXX-XXXX
+        if (value.length <= 6) {
+          value = `(${value.slice(0, 2)}) ${value.slice(2)}`;
+        } else if (value.length <= 10) {
+          value = `(${value.slice(0, 2)}) ${value.slice(2, 6)}-${value.slice(6)}`;
+        } else {
+          value = `(${value.slice(0, 2)}) ${value.slice(2, 7)}-${value.slice(7, 11)}`;
+        }
+      } else if (value.length > 0) {
+        value = `(${value}`;
+      }
+      
+      input.value = value;
+    };
+
+    // Apply phone mask on input
+    const phoneInput = contactForm.querySelector('#celular');
+    if (phoneInput) {
+      phoneInput.addEventListener('input', () => applyPhoneMask(phoneInput));
+      phoneInput.addEventListener('blur', () => applyPhoneMask(phoneInput));
+    }
+
+    // Real-time validation on blur
+    contactForm.querySelectorAll('.form-input, .form-textarea').forEach((field) => {
+      field.addEventListener('blur', () => {
+        if (field.hasAttribute('required') && !field.value.trim()) {
+          showError(field, 'Este campo é obrigatório.');
+        } else if (field.type === 'email' && field.value.trim() && !validateEmail(field.value.trim())) {
+          showError(field, 'Por favor, insira um e-mail válido.');
+        } else if (field.type === 'tel' && field.value.trim() && !validatePhone(field.value)) {
+          showError(field, 'Informe o celular com DDD. Ex: (53) 99999-9999');
+        } else {
+          clearError(field);
+        }
+      });
+
+      field.addEventListener('input', () => {
+        if (field.closest('.form-group')?.classList.contains('has-error')) {
+          if (field.type === 'email' && field.value.trim() && validateEmail(field.value.trim())) {
+            clearError(field);
+          } else if (field.type === 'tel' && field.value.trim() && validatePhone(field.value)) {
+            clearError(field);
+          } else if (field.value.trim() && field.type !== 'email' && field.type !== 'tel') {
+            clearError(field);
+          }
+        }
+      });
+    });
+
+    // Consent checkbox validation
+    const consentCheckbox = contactForm.querySelector('#consent');
+    if (consentCheckbox) {
+      consentCheckbox.addEventListener('change', () => {
+        if (consentCheckbox.checked) {
+          clearError(consentCheckbox);
+        }
+      });
+    }
+
+    // Form submit
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      let isValid = true;
+
+      // Validate required fields
+      const nome = contactForm.querySelector('#nome');
+      const email = contactForm.querySelector('#email');
+      const celular = contactForm.querySelector('#celular');
+      const consent = contactForm.querySelector('#consent');
+
+      if (!nome.value.trim()) {
+        showError(nome, 'Este campo é obrigatório.');
+        isValid = false;
+      } else {
+        clearError(nome);
+      }
+
+      if (!email.value.trim()) {
+        showError(email, 'Este campo é obrigatório.');
+        isValid = false;
+      } else if (!validateEmail(email.value.trim())) {
+        showError(email, 'Por favor, insira um e-mail válido.');
+        isValid = false;
+      } else {
+        clearError(email);
+      }
+
+      if (!celular.value.trim()) {
+        showError(celular, 'Este campo é obrigatório.');
+        isValid = false;
+      } else if (!validatePhone(celular.value)) {
+        showError(celular, 'Informe o celular com DDD. Ex: (53) 99999-9999');
+        isValid = false;
+      } else {
+        clearError(celular);
+      }
+
+      if (!consent.checked) {
+        const consentGroup = consent.closest('.form-consent');
+        if (consentGroup) {
+          consentGroup.classList.add('has-error');
+          const errorEl = consentGroup.querySelector('.form-error');
+          if (errorEl) errorEl.textContent = 'Você deve concordar com a Política de Privacidade para continuar.';
+        }
+        isValid = false;
+      } else {
+        const consentGroup = consent.closest('.form-consent');
+        if (consentGroup) {
+          consentGroup.classList.remove('has-error');
+          const errorEl = consentGroup.querySelector('.form-error');
+          if (errorEl) errorEl.textContent = '';
+        }
+      }
+
+      if (!isValid) {
+        // Focus first invalid field
+        const firstInvalid = contactForm.querySelector('.form-group.has-error .form-input, .form-group.has-error .form-textarea, .form-group.has-error .form-checkbox');
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+
+      // Build message
+      const messageLines = [
+        'Olá! Gostaria de entrar em contato.',
+        '',
+        `*Nome:* ${nome.value.trim()}`,
+        `*E-mail:* ${email.value.trim()}`,
+        `*Celular:* ${celular.value.trim()}`,
+        '',
+        `*Mensagem:*`,
+        `${contactForm.querySelector('#mensagem').value.trim() || '(não informada)'}`,
+        '',
+        'Vim pelo site e gostaria de mais informações.'
+      ];
+
+      const message = messageLines.join('\n');
+      const encodedMessage = encodeURIComponent(message);
+      const whatsappUrl = `${WHATSAPP_URL}?text=${encodedMessage}`;
+
+      // Open WhatsApp in new tab
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
+      // Optional: show confirmation toast (not clearing form immediately)
+      // The user can decide to send or cancel in WhatsApp
+    });
+  }
 })();
