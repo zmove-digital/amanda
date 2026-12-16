@@ -113,7 +113,7 @@
   // Subtle reveal on scroll (respects reduced motion)
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const revealTargets = document.querySelectorAll(
-    '.service-card, .step, .testimonial-card, .about-photo-frame, .about-content, .space-content, .space-photo, .format-item, .contact-card, .faq-item'
+    '.service-card, .step, .about-photo-frame, .about-content, .space-content, .space-photo, .format-item, .contact-card, .faq-item'
   );
 
   if (!prefersReduced && 'IntersectionObserver' in window) {
