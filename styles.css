@@ -487,7 +487,7 @@ button::-moz-focus-inner {
   max-width: 660px;
   width: min(100% - 48px, 1180px);
   margin: 0 auto;
-  padding: calc(96px + 120px) 0 72px;
+  padding: clamp(420px, 54vh, 560px) 0 72px;
   color: var(--ink);
 }
 
