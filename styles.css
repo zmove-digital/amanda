@@ -446,7 +446,8 @@ button::-moz-focus-inner {
 .hero-layout {
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 55% 45%;
+  grid-template-columns: 55% 50%;
+  width: 105%;
   align-items: stretch;
 }
 
@@ -489,18 +490,20 @@ button::-moz-focus-inner {
   letter-spacing: -0.02em;
   color: #3E3A36;
   margin-bottom: 28px;
-  text-wrap: balance;
-  max-width: 650px;
+  max-width: 720px;
 }
 
-.hero-title-main {
+.hero-title-line {
   display: block;
 }
 
 .hero-title-accent {
-  display: block;
   font-style: italic;
   color: #8C6E5A;
+}
+
+.hero-title-highlight {
+  color: #51a7b0;
 }
 
 .hero.hero-banner .hero-lead {
@@ -1843,7 +1846,8 @@ a.contact-value:hover {
 
   .hero-layout {
     min-height: auto;
-    grid-template-columns: 54% 46%;
+    grid-template-columns: 54% 50%;
+    width: 104%;
   }
 
   .hero-banner-inner {
@@ -2055,6 +2059,7 @@ a.contact-value:hover {
     display: flex;
     flex-direction: column;
     min-height: auto;
+    width: 100%;
   }
 
   .hero-content-col {
