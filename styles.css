@@ -582,6 +582,8 @@ button::-moz-focus-inner {
 }
 
 .hero.hero-banner .hero-actions .btn {
+  flex: 1 1 0;
+  justify-content: center;
   min-height: 64px;
   padding: 18px 30px;
 }
