@@ -255,7 +255,7 @@ button::-moz-focus-inner {
 }
 
 .nav-wrap {
-  min-height: 84px;
+  min-height: 96px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -276,9 +276,9 @@ button::-moz-focus-inner {
 
 .brand-logo-full {
   display: block;
-  height: 62px;
+  height: 82px;
   width: auto;
-  max-width: min(420px, 52vw);
+  max-width: min(520px, 56vw);
   min-width: 0;
   object-fit: contain;
 }
@@ -1927,7 +1927,7 @@ a.contact-value:hover {
 
   .brand-logo-full {
     display: block;
-    height: 44px;
+    height: 58px;
     width: auto;
     max-width: 100%;
     flex: 0 1 auto;
