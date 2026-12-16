@@ -298,9 +298,9 @@ button::-moz-focus-inner {
 
 .brand-logo-full {
   display: block;
-  width: 150px;
+  width: 255px;
   height: auto;
-  max-width: min(150px, 30vw);
+  max-width: min(255px, 42vw);
   min-width: 0;
   object-fit: contain;
 }
@@ -2127,6 +2127,11 @@ a.contact-value:hover {
     font-size: 16px;
   }
 
+  .site-header .nav-wrap {
+    width: min(100% - 28px, 1320px);
+    gap: 8px;
+  }
+
   .brand {
     gap: 8px;
     flex: 1 1 auto;
@@ -2137,7 +2142,7 @@ a.contact-value:hover {
 
   .brand-logo-full {
     display: block;
-    height: 58px;
+    height: 98px;
     width: auto;
     max-width: 100%;
     flex: 0 1 auto;
