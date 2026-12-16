@@ -464,7 +464,7 @@ button::-moz-focus-inner {
   width: 100%;
   max-width: 650px;
   margin: 0;
-  padding: calc(90px + 52px) 3vw 56px 6.7vw;
+  padding: calc(90px + 52px) 3vw 56px 13.4vw;
   color: var(--ink);
   display: flex;
   flex-direction: column;
@@ -1864,7 +1864,7 @@ a.contact-value:hover {
 
   .hero-banner-inner {
     max-width: none;
-    padding: calc(90px + 40px) 24px 44px 5vw;
+    padding: calc(90px + 40px) 24px 44px 10vw;
   }
 
   .hero.hero-banner .hero-title {
@@ -2112,7 +2112,7 @@ a.contact-value:hover {
     margin: 0;
     max-width: none;
     width: 100%;
-    padding: calc(90px + 26px) 20px 26px;
+    padding: calc(90px + 26px) 20px 26px 40px;
     background: #f7ece6;
   }
 
