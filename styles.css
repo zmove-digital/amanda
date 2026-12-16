@@ -433,9 +433,9 @@ button::-moz-focus-inner {
 .hero.hero-banner {
   width: 100%;
   max-width: 100%;
-  min-height: clamp(680px, 94vh, 920px);
+  min-height: clamp(760px, 96vh, 980px);
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   padding: 0;
   background: #f7ece6;
   position: relative;
@@ -456,7 +456,7 @@ button::-moz-focus-inner {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 68% 22%;
+  object-position: 72% 18%;
   display: block;
   filter: saturate(0.94) brightness(0.99) contrast(1.01);
 }
@@ -467,26 +467,27 @@ button::-moz-focus-inner {
   display: block;
   background:
     linear-gradient(90deg,
-      rgba(247, 236, 230, 0.96) 0%,
-      rgba(247, 236, 230, 0.90) 24%,
-      rgba(247, 236, 230, 0.72) 38%,
-      rgba(247, 236, 230, 0.42) 52%,
-      rgba(247, 236, 230, 0.14) 66%,
-      rgba(247, 236, 230, 0.00) 78%),
+      rgba(247, 236, 230, 0.94) 0%,
+      rgba(247, 236, 230, 0.86) 22%,
+      rgba(247, 236, 230, 0.62) 36%,
+      rgba(247, 236, 230, 0.30) 50%,
+      rgba(247, 236, 230, 0.08) 64%,
+      rgba(247, 236, 230, 0.00) 76%),
     linear-gradient(180deg,
-      rgba(247, 236, 230, 0.62) 0%,
-      rgba(247, 236, 230, 0.10) 18%,
-      rgba(247, 236, 230, 0.00) 42%,
-      rgba(247, 236, 230, 0.10) 100%);
+      rgba(247, 236, 230, 0.48) 0%,
+      rgba(247, 236, 230, 0.08) 16%,
+      rgba(247, 236, 230, 0.00) 34%,
+      rgba(247, 236, 230, 0.00) 58%,
+      rgba(247, 236, 230, 0.12) 100%);
 }
 
 .hero-banner-inner {
   position: relative;
   z-index: 1;
-  max-width: 680px;
+  max-width: 660px;
   width: min(100% - 48px, 1180px);
   margin: 0 auto;
-  padding: calc(96px + 58px) 0 72px;
+  padding: calc(96px + 120px) 0 72px;
   color: var(--ink);
 }
 
@@ -1978,7 +1979,7 @@ a.contact-value:hover {
   }
 
   .hero.hero-banner {
-    min-height: 78svh;
+    min-height: 92svh;
     padding-top: 0;
     padding-bottom: 0;
     background: #f7ece6;
@@ -1997,7 +1998,7 @@ a.contact-value:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 68% 18%;
+    object-position: 70% 16%;
     filter: saturate(0.94) brightness(0.98);
   }
 
@@ -2005,16 +2006,17 @@ a.contact-value:hover {
     display: block;
     background:
       linear-gradient(180deg,
-        rgba(247, 236, 230, 0.72) 0%,
-        rgba(247, 236, 230, 0.34) 18%,
-        rgba(247, 236, 230, 0.10) 34%,
-        rgba(247, 236, 230, 0.16) 48%,
-        rgba(247, 236, 230, 0.84) 72%,
-        rgba(247, 236, 230, 0.96) 100%),
+        rgba(247, 236, 230, 0.58) 0%,
+        rgba(247, 236, 230, 0.18) 14%,
+        rgba(247, 236, 230, 0.02) 30%,
+        rgba(247, 236, 230, 0.00) 46%,
+        rgba(247, 236, 230, 0.34) 62%,
+        rgba(247, 236, 230, 0.90) 82%,
+        rgba(247, 236, 230, 0.98) 100%),
       linear-gradient(90deg,
-        rgba(247, 236, 230, 0.74) 0%,
-        rgba(247, 236, 230, 0.46) 34%,
-        rgba(247, 236, 230, 0.10) 72%);
+        rgba(247, 236, 230, 0.56) 0%,
+        rgba(247, 236, 230, 0.24) 34%,
+        rgba(247, 236, 230, 0.04) 72%);
   }
 
   .hero-banner-inner {
@@ -2027,7 +2029,7 @@ a.contact-value:hover {
     margin: 0;
     max-width: none;
     width: 100%;
-    padding: calc(96px + 24px) 20px 34px;
+    padding: calc(96px + 36px) 20px 34px;
     background: transparent;
   }
 
