@@ -616,24 +616,13 @@ button::-moz-focus-inner {
   padding: 0;
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  letter-spacing: 0.14em;
   color: var(--hero-claro-suave);
 }
 
 .hero-meta li {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-}
-
-.hero-meta li::before {
-  content: "";
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--hero-accent);
-  flex-shrink: 0;
 }
 
 .hero-media {
