@@ -2214,7 +2214,7 @@ a.contact-value:hover {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 46% 54%;
+  grid-template-columns: 62% 38%;
   gap: 65px;
   align-items: start;
 }
@@ -2570,7 +2570,7 @@ a.contact-value:hover {
 
 @media (max-width: 1180px) {
   .contact-grid {
-    grid-template-columns: 46% 54%;
+    grid-template-columns: 60% 40%;
     gap: 48px;
   }
   
@@ -2581,7 +2581,7 @@ a.contact-value:hover {
 
 @media (max-width: 1020px) {
   .contact-grid {
-    grid-template-columns: 48% 52%;
+    grid-template-columns: 62% 38%;
     gap: 40px;
   }
 }
