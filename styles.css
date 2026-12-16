@@ -851,6 +851,10 @@ button::-moz-focus-inner {
   color: var(--ink-muted);
 }
 
+.service-card p + p {
+  margin-top: 12px;
+}
+
 .areas-note {
   margin-top: 36px;
   text-align: center;
