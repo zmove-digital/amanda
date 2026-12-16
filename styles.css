@@ -536,7 +536,7 @@ button::-moz-focus-inner {
   letter-spacing: -0.02em;
   color: var(--hero-claro);
   margin-bottom: 26px;
-  max-width: 620px;
+  max-width: 1000px;
 }
 
 .hero-title-sr {
@@ -553,6 +553,12 @@ button::-moz-focus-inner {
 
 .hero-title-line {
   display: block;
+}
+
+@media (min-width: 701px) {
+  .hero-title-line {
+    white-space: nowrap;
+  }
 }
 
 .hero-title-highlight {
@@ -1906,7 +1912,7 @@ a.contact-value:hover {
   }
 
   .hero.hero-banner .hero-title {
-    max-width: 520px;
+    max-width: 900px;
     font-size: clamp(44px, 5.2vw, 64px);
   }
 
