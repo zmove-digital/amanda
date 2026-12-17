@@ -1,542 +1,830 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <script async src="https://monitor-pge.pages.dev/vigia.js" data-site-id="6f43ea13-4c2b-42bd-82fc-cb2b0959b746"></script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Amanda Casagrande - Psicóloga | CRP 07/40426 em Pelotas/RS. Atendimento psicológico presencial e online com acolhimento, ética e sigilo. Agende sua conversa inicial.">
-  <title>Amanda Casagrande | Psicóloga em Pelotas/RS</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Amanda Casagrande, psicóloga clínica em Pelotas/RS. Psicoterapia presencial e online, com acolhimento e prática baseada em evidências.">
+  <title>Amanda Casagrande | Psicóloga Clínica</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&amp;family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&amp;family=Lato:wght@400;500;600&amp;family=Montserrat:wght@500;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="images/favicon.png" type="image/png" sizes="512x512">
-  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAAAAAAAAAQCEeRdzAAAHUUlEQVR4nO2bB4xUVRSGv8WRIiqIuIAhoUhRxEIRNRhbLASDYKEIKCwIQRAREGkSjKKocVU6ClhQaYoBFQuiggquSlcTexdioQq6CIo55n/J8/rezJvZmdl11j+ZwM6b9+be/557zn/OuZNHOUesnM+f/wlI8wOrArcDI4H9lEMCrgWGAs8Br1POCKgFjNH/ry+PBNwG5OvPS4ATgQ8pJwScDhT4/q4EDAQGUU4IuBs41HmvB3AX8C05TsDVwDkB71cDrvP5hZwkoIYIsJUeFXC9L3Af8HOZnD0lF0JjgZeBQqAbUN+5nq/QaATlHAEnAC19Kz9DvsCFOcLpwO5cI2CMJuYpvoeBYdIDftRVhJhEDhFwLnAk8JTvPdvns7UtXNyoa3vJEQKGhZj7g1KBFgH8MN/QG5hGDhBwJbATWB1wzWL+XGBwiBXYNvkthe+sDNQG6gA1gcOACkCxxvIjsBXYnmkCKgADgCFxPjNF4c8G6UcjoBcwM+J3nQJcALQCjvGNtaK2X22R4cFI+BRYo8i0JgrZMZKDObOPEmh8G8RCRxr7reARYF/IvdWBnkAn4HfgLRH2MbANOOD77OEKu2cBV4gsC7ttgREax5PALGBLOgioLHnbJ8JnJ2kirjxuqvfnOO9XkVWZ5awHxgFvJ/iOPcAHehlJLYCbgO663hi4VT7pfuBekZoyAX00uK8ifHYTsFT+wsVw+QkvfLYHJssqjIA3SA0btEBz9DzLRtE2uQPoCPQDNqdCQBVNxvZwVBjrl8tvuALKnjVfK2Pb4nEpxn+tUAp4DTgDeAi4ynd/G2AVcDHwbrIEFADrkszszAktB9qFiKheGsw9KqGlE3u0FbbI4vw+pkWyBFQCOiuOJ4vCEAKa6zU1A5P3w3zCIbIyD35HShQCemjffJ3CAFbIk5undvEDMJrMY6jkeJA/IhEBeUBX4IYSDKAwhIB8WcfTZB7mXE9SFEqKgE7aRxaHU8VSeWjbey65o7JEwG5lpStcpxxLcGPvNOTyB9UrWCyL8qOVTDMbJLwKPKuIFomAtsCfEQRJGEypnSxn11Rx32SsixFZIgAtRJOoBPRVfE4WLeU36itBKVLHKGjyXnw2vfAMmYeF8s+jENBQE7AOT1Q01p42ybwA/u4TePm/PxYHYXSWCLDtuCMKAb2Bl5Lo7/UHukjZLXOumadvneD+1hIu88gyYgFPMnM9X2YcNcxZdfhS4NeAG6xqHAVjVWHaX9oEdNQ++T7C/TNk5kGpLyLG0lQ/vgQaBHy2GXBNQKaYdQK6qqiRCBOUn5vcJI6D8/qFHu6U/LUCiYtR2gapVI3SQkBTFSUso4qHzgpxZvbxcHbAxQ2yHNs6LhopZZ1cWgR0UVvb4n8Y6qooalWYKCHRRQUVT28OKKF7uuAxYFdpEHCekzkFYaKqu6FlJl8W2TDk/b2q4owPIXiwtlhWCWiplf9HxcRBe0nJJyI8u4aKmUFRBm2DQU5h08MQ1fIsY8waARclkL15GpiZbhRU903WD6vmosnNCkmJa2orxHOwaSfgTOCBOE8tUKXV6n1RUCUkyvhT0mkqsx8VIq6s9fZFNgiopkGETa5SEhXhKPV+D6Y1HtXBKhdHqM1mOUnGCThOKi6ss9JPdbRkqkLWtfkjwApOVWPD6xZP0fMte3TRU9c3ZoqBmP6tF8fh2GAvcyqsUbBLpNr9fhwrh7vSpwzniwQXFZVUJdIbJSagpjovQTBH9KL6b8lgm+5xCUBFEI8AJHx6haTMHYALgVcyScD+EIdl5nqaBpEsilVKC5K8lv/fosYm6u4sk6UFYYLKWQczRcAnASZeTS3wsW4pOQms1plBF3X0faYFPEyNQ0AbOUo7b5TOuR+I+ZoY+2Tuc5WZjZRaW1uCb1yu1XO7Q0hTzPF1g1b5DlsedFY7z9cSjyfTo6K2Cj5FMacIMkZJyk4JlI1pKEGt1QoG6YH+WnkUMYKkcSbQQcQX+QnYniHlNTOEANQFXqzaYTYx0NtOsSx86zzJ5+MDruWrbW0iK1toL+duTjorBOyTaduhiSB0V83ejs9kGnk6M4DnY2JZon2RGiBWSAmC5SDvA+9leBzDFdZR05Rs/mRmgEzPyudBun+Rjt+l0oSNgta+1f/MO+QVI3vYLgswcz864AMWlp5XWp5up1hbvqiqNI/5ge9K40dTmyR2lqhg4qK5FF9HrVI6YGW3F2R5K+Vztpbmr8belLZfELIdmumcUIGOu5U09V4i65qosGt6o9R/NrdezdfpIQcX6ig3KJSS/CXJ51dU4XachJidZH+nrP1u8Cf5hG4Kk65OOET6obOyxYURfEM9Vau765xQt0T9zRiljwU6RNFDJ8XaOOcIGqjnOF6d5iL5hz1a6VrKOJuoMbtJxdbAFS+LBKBO0Gy9WikStNWk8pUIVVejtZ3Sd7Ogb5Ryr1elenOyR+1ilD2s0wutaA0VVbyTHcUqp+0IacbyXyfAj2I1YBI1YXKWADKNvwC+M4AATIAyEAAAAABJRU5ErkJggg==" type="image/png" sizes="64x64">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">  <link rel="stylesheet" href="./style.css?v=34">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <!-- Header -->
-  <header class="site-header" id="topo">
-    <div class="container nav-wrap">
-      <a class="brand" href="#topo" aria-label="Amanda Casagrande - Psicóloga | CRP 07/40426 - início">
-        <img src="images/logo-sfundo.png" alt="Amanda Casagrande - Psicóloga Clínica" class="brand-logo-full" width="1038" height="296" decoding="async">
-      </a>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="siteNav">
-        <span></span><span></span><span></span>
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+     
+<a class="brand" href="#inicio">
+  <img
+    src="assets/logo-amanda-completa.png"
+    alt="Amanda Casagrande — Psicóloga · CRP 07/40426"
+    class="brand-logo"
+  >
+</a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
       </button>
 
-      <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
-        <a href="#areas" class="nav-link">Áreas de atuação</a>
-        <a href="#sobre" class="nav-link">Sobre mim</a>
-        <a href="#como-funciona" class="nav-link">Como funciona</a>
-        <a href="#duvidas" class="nav-link">Dúvidas</a>
-        <a class="btn btn-primary btn-small nav-cta" href="https://wa.me/5551992592619?text=Ol%C3%A1%2C%20Amanda!%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener noreferrer">Agendar consulta</a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#atuacao">Atuação</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#espaco">O espaço</a>
+        <a href="#duvidas">Dúvidas</a>
+       <a class="nav-cta" data-whatsapp href="#">AGENDAR CONSULTA</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero hero-banner" aria-label="Apresentação">
-      <div class="hero-layout">
-        <div class="hero-content-col">
-          <div class="hero-banner-inner">
-            <p class="eyebrow hero-eyebrow">Psicologia clínica • Pelotas/RS</p>
-            <h1 class="hero-title-sr">Um espaço para dar sentido ao que você sente e transformar o que vive</h1>
-            <div class="hero-title" role="presentation">
-              <p class="hero-title-line">Um espaço para dar</p>
-              <p class="hero-title-line">sentido ao que você sente</p>
-              <p class="hero-title-line">e <span class="hero-title-highlight">transformar</span> o que vive</p>
-            </div>
-            <p class="hero-lead">
-              Um acompanhamento que une escuta sensível, reflexão e estratégias práticas. Um trabalho construído em conjunto, respeitando sua individualidade e buscando novas perspectivas para o dia a dia.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="https://wa.me/5551992592619?text=Ol%C3%A1%2C%20Amanda!%20Gostaria%20de%20agendar%20uma%20conversa%20inicial." target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 20l1-4.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Agendar pelo WhatsApp
-              </a>
-              <a class="btn btn-outline hero-btn-outline" href="#como-funciona">Como funciona</a>
-            </div>
-            <ul class="hero-meta" aria-label="Informações complementares">
-              <li>JOVENS E ADULTOS</li>
-              <li>ATENDIMENTO PRESENCIAL EM PELOTAS OU ON-LINE</li>
-              <li>ACT &amp; DBT</li>
-            </ul>
-          </div>
+  <main id="conteudo">
+    <section class="hero section-pad" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          
+<span class="eyebrow">
+  PSICOLOGIA CLÍNICA · CUIDADO INDIVIDUALIZADO
+</span>
+
+<h1>
+  Um espaço para dar sentido ao que você sente
+  e <em>transformar</em> o que vive.
+</h1>
+
+<p class="hero-lead">
+  Acompanhamento que une escuta sensível, reflexão e estratégias práticas. Um trabalho construído em conjunto, respeitando sua individualidade e buscando novas perspectivas para o dia a dia.
+</p>
+
+          
+<div class="hero-actions">
+  <a class="button button-dark whatsapp-button" data-whatsapp href="#">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3.2A12.7 12.7 0 0 0 5.1 22.35L3.4 28.6l6.4-1.68A12.7 12.7 0 1 0 16.04 3.2Zm0 23.1c-2 0-3.96-.54-5.66-1.57l-.4-.24-3.8 1 1.02-3.7-.26-.42a10.4 10.4 0 1 1 9.1 4.93Zm5.72-7.8c-.31-.16-1.84-.91-2.12-1.02-.28-.1-.49-.16-.7.16-.2.31-.8 1.02-.98 1.23-.18.2-.36.23-.67.08-.31-.16-1.31-.48-2.5-1.52-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.15-.18.2-.31.31-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.6-.5-.52-.7-.53h-.6c-.2 0-.54.08-.82.39-.28.31-1.08 1.06-1.08 2.58s1.1 2.99 1.25 3.2c.15.2 2.17 3.31 5.25 4.64.73.31 1.3.5 1.74.64.73.23 1.4.2 1.93.12.59-.09 1.84-.75 2.1-1.47.26-.72.26-1.34.18-1.47-.08-.13-.28-.2-.59-.36Z"/></svg>
+    Agendar pelo WhatsApp
+  </a>
+
+  <a class="button button-outline" href="#sobre">
+    Conheça meu trabalho
+  </a>
+</div>
+
+          
+<div class="hero-info">
+  <span>
+    <i aria-hidden="true">✦</i>
+    JOVENS E ADULTOS
+  </span>
+
+  <span>
+    <i aria-hidden="true">✦</i>
+    ATENDIMENTO PRESENCIAL EM PELOTAS OU ON-LINE
+  </span>
+
+  <span>
+    <i aria-hidden="true">✦</i>
+    ACT E DBT
+  </span>
+</div>
+
         </div>
 
-        <div class="hero-media" aria-hidden="true">
-          <img src="images/amanda-hero.webp" srcset="images/amanda-hero.webp 800w, images/amanda-hero-2x.webp 1600w" sizes="(max-width: 900px) 100vw, 58vw" alt="" class="hero-media-img" width="1600" height="2000" loading="eager" fetchpriority="high" decoding="async">
-          <div class="hero-overlay"></div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-photo-wrap">
+            <img class="hero-photo" src="assets/foto-profissional.jpeg" alt="Retrato profissional de Amanda Casagrande">
+          </div>
+          <div class="hero-stamp">
+            <span>AC</span>
+            <small>ESCUTA<br>COM PRESENÇA</small>
+          </div>
+          <div class="hero-caption">Cuidado, técnica e sensibilidade em cada etapa.</div>
         </div>
+      </div>
+      
+    </section>
+
+    <section class="moving-band" aria-label="Princípios do acompanhamento psicológico">
+      <div class="moving-track" aria-hidden="true">
+        <span>ESCUTA SENSÍVEL</span><i>✦</i><span>ACOLHIMENTO</span><i>✦</i><span>PRÁTICA BASEADA EM EVIDÊNCIAS</span><i>✦</i><span>PRESENÇA ATIVA</span><i>✦</i><span>RESPEITO À INDIVIDUALIDADE</span><i>✦</i>
+        <span>ESCUTA SENSÍVEL</span><i>✦</i><span>ACOLHIMENTO</span><i>✦</i><span>PRÁTICA BASEADA EM EVIDÊNCIAS</span><i>✦</i><span>PRESENÇA ATIVA</span><i>✦</i><span>RESPEITO À INDIVIDUALIDADE</span><i>✦</i>
       </div>
     </section>
 
-    <!-- Areas -->
-    <section class="section section-soft" id="areas" aria-labelledby="areas-title">
+    <section class="section-pad areas-section" id="atuacao">
       <div class="container">
-        <div class="section-heading section-heading-center">
-          <p class="eyebrow">Áreas de atuação</p>
-          <h2 id="areas-title">Um olhar cuidadoso para<br>diferentes experiências da vida.</h2>
-          <p class="section-lead">Cada história é única, assim como as questões que surgem ao longo da vida. O acompanhamento considera suas necessidades e particularidades, utilizando recursos terapêuticos adequados a cada processo.</p>
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">ÁREAS DE ATUAÇÃO</span>
+            <h2>Um olhar cuidadoso para <em>diferentes experiências</em> da vida.</h2>
+          </div>
+          <p>Cada história é única, assim como as questões que surgem ao longo da vida. O acompanhamento considera suas necessidades e particularidades, utilizando recursos terapêuticos adequados a cada processo.</p>
         </div>
 
-        <div class="cards-grid">
-          <article class="service-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M9 9.5h.01M15 9.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Desregulação emocional e impulsividade</h3>
-            <p>Acompanhamento de dificuldades intensas na regulação das emoções, impulsividade e crises emocionais recorrentes.</p>
-            <p>A Terapia Comportamental Dialética (DBT) oferece recursos para lidar com essas experiências, sendo também utilizada em casos de transtorno da personalidade borderline (TPB).</p>
-          </article>
+       <div class="areas-grid">
 
-          <article class="service-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-3 4.2 4.2 0 0 1 7 3c0 5.7-7 10.2-7 10.2Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 10h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Ansiedade, depressão e<br>prevenção de recaídas</h3>
-            <p>Trabalho com quadros ansiosos e depressivos, buscando desenvolver recursos para lidar com o sofrimento emocional e construir mudanças.</p>
-            <p>São utilizadas abordagens como a Terapia de Aceitação e Compromisso (ACT), a Ativação Comportamental (BA) e a Terapia Cognitiva Baseada em Mindfulness (MBCT), também voltada à prevenção de recaídas depressivas.</p>
-          </article>
+  <article class="area-card">
+    <div class="area-icon-box" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M9.5 10h.01M14.5 10h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M9 14c.8.9 1.8 1.3 3 1.3s2.2-.4 3-1.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </div>
 
-          <article class="service-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3v2m0 14v2M4.2 7.2l1.4 1.4m12.8 6.8 1.4 1.4M3 12h2m14 0h2M5.6 18.4l1.4-1.4m10-10 1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
-            </div>
-            <h3>Autocrítica, vergonha e culpa</h3>
-            <p>Acompanhamento de padrões rígidos de autocrítica, sentimentos de inadequação, vergonha e culpa.</p>
-            <p>A Terapia Focada na Compaixão (CFT) trabalha o desenvolvimento da autocompaixão e de uma relação menos punitiva consigo mesmo.</p>
-          </article>
+    <h3>Desregulação emocional e impulsividade</h3>
 
-          <article class="service-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 4c-3 0-7 2-7 7 0 4 3 7 7 9 4-2 7-5 7-9 0-5-4-7-7-7Z" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v4l2.5 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Relacionamentos e vida conjugal</h3>
-            <p>Trabalho com dificuldades interpessoais, padrões relacionais e desafios da vida conjugal.</p>
-            <p>A Psicoterapia Analítica Funcional (FAP) explora padrões de relacionamento na própria relação terapêutica, enquanto a Terapia Comportamental Integrativa de Casais (IBCT) trabalha a aceitação e a mudança nas dinâmicas conjugais.</p>
-          </article>
+    <p>
+      Acompanhamento de dificuldades intensas na regulação das emoções, impulsividade e crises emocionais recorrentes.
+    </p>
 
-          <article class="service-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" stroke="currentColor" stroke-width="1.5"/><path d="M3 20c0-2.8 2.2-5 5-5s5 2.2 5 5M14 15c2.2 0 4 1.8 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Sofrimento crônico, dor,<br>trauma e luto</h3>
-            <p>Acompanhamento de experiências como dor crônica, estresse pós-traumático, luto, compulsões, uso de substâncias e transtornos alimentares.</p>
-            <p>O trabalho busca desenvolver recursos para lidar com experiências difíceis e construir uma vida mais alinhada aos próprios valores.</p>
-          </article>
+    <p>
+      A <strong>Terapia Comportamental Dialética</strong> (DBT) oferece recursos para lidar com essas experiências, sendo também utilizada em casos de transtorno da personalidade borderline (TPB).
+    </p>
+  </article>
 
-          <article class="service-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v7a2.5 2.5 0 0 1-2.5 2.5h-6l-4.2 3v-3H6.5A2.5 2.5 0 0 1 4 14.5v-7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </div>
-            <h3>Autocrítica, vergonha e culpa</h3>
-            <p>Acompanhamento de padrões rígidos de autocrítica, sentimentos de inadequação, vergonha e culpa.</p>
-            <p>A Terapia Focada na Compaixão (CFT) trabalha o desenvolvimento da autocompaixão e de uma relação menos punitiva consigo mesmo.</p>
-          </article>
-        </div>
+  <article class="area-card">
+    <div class="area-icon-box" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none">
+    <path d="M3 9c1.2 0 1.8-.7 2.5-1.4C6.2 6.9 6.9 6.2 8 6.2s1.8.7 2.5 1.4c.7.7 1.4 1.4 2.5 1.4s1.8-.7 2.5-1.4c.7-.7 1.4-1.4 2.5-1.4s1.8.7 2.5 1.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M3 13c1.2 0 1.8-.7 2.5-1.4.7-.7 1.4-1.4 2.5-1.4s1.8.7 2.5 1.4c.7.7 1.4 1.4 2.5 1.4s1.8-.7 2.5-1.4c.7-.7 1.4-1.4 2.5-1.4s1.8.7 2.5 1.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M3 17c1.2 0 1.8-.7 2.5-1.4.7-.7 1.4-1.4 2.5-1.4s1.8.7 2.5 1.4c.7.7 1.4 1.4 2.5 1.4s1.8-.7 2.5-1.4c.7-.7 1.4-1.4 2.5-1.4s1.8.7 2.5 1.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+  </svg>
+</div>
 
-        <p class="areas-note">Não encontrou o que procura? <a class="text-link" href="https://wa.me/5551992592619?text=Ol%C3%A1%2C%20Amanda!%20Gostaria%20de%20saber%20se%20voc%C3%AA%20atende%20a%20minha%20demanda." target="_blank" rel="noopener noreferrer">Me chama no WhatsApp</a> e conversamos.</p>
+    <h3>Ansiedade, depressão e prevenção de recaídas</h3>
+
+    <p>
+      Trabalho com quadros ansiosos e depressivos, buscando desenvolver recursos para lidar com o sofrimento emocional e construir mudanças.
+    </p>
+
+    <p>
+      São utilizadas abordagens como a <strong>Terapia de Aceitação e Compromisso</strong> (ACT), a <strong>Ativação Comportamental</strong> (BA) e a <strong>Terapia Cognitiva Baseada em Mindfulness</strong> (MBCT), também voltada à prevenção de recaídas depressivas.
+    </p>
+  </article>
+
+  <article class="area-card">
+    <div class="area-icon-box" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none">
+    <path d="M12 20s-6.5-3.9-6.5-9A3.8 3.8 0 0 1 9.3 7c1.2 0 2.1.5 2.7 1.4.6-.9 1.5-1.4 2.7-1.4a3.8 3.8 0 0 1 3.8 4c0 5.1-6.5 9-6.5 9Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+  </svg>
+</div>
+
+    <h3>Autocrítica, vergonha e culpa</h3>
+
+    <p>
+      Acompanhamento de padrões rígidos de autocrítica, sentimentos de inadequação, vergonha e culpa.
+    </p>
+
+    <p>
+      A <strong>Terapia Focada na Compaixão</strong> (CFT) trabalha o desenvolvimento da autocompaixão e de uma relação menos punitiva consigo mesmo.
+    </p>
+  </article>
+
+  <article class="area-card">
+    <div class="area-icon-box" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none">
+        <circle cx="9" cy="9" r="2.4" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="15.5" cy="10" r="2.1" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M5.6 17.2c.7-1.8 2.2-2.7 3.9-2.7s3.2.9 3.9 2.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M13.6 17.2c.5-1.4 1.7-2.1 3-2.1 1.1 0 2.1.4 2.9 1.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <h3>Relacionamentos e vida conjugal</h3>
+
+    <p>
+      Trabalho com dificuldades interpessoais, padrões relacionais e desafios da vida conjugal.
+    </p>
+
+    <p>
+      A <strong>Psicoterapia Analítica Funcional</strong> (FAP) explora padrões de relacionamento na própria relação terapêutica, enquanto a <strong>Terapia Comportamental Integrativa de Casais</strong> (IBCT) trabalha a aceitação e a mudança nas dinâmicas conjugais.
+    </p>
+  </article>
+
+  <article class="area-card">
+    <div class="area-icon-box" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none">
+    <circle cx="12" cy="12" r="1.7" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M12 8.3c.8-1.7 2.7-2.3 4-1.2 1.1 1 .9 2.9-.6 4-1 .7-2.1 1-3.4 1.2.3-1.3.7-2.4 1.4-4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M15.7 12c1.7.8 2.3 2.7 1.2 4-1 1.1-2.9.9-4-.6-.7-1-1-2.1-1.2-3.4 1.3.3 2.4.7 4 1.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M12 15.7c-.8 1.7-2.7 2.3-4 1.2-1.1-1-.9-2.9.6-4 1-.7 2.1-1 3.4-1.2-.3 1.3-.7 2.4-1.4 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M8.3 12c-1.7-.8-2.3-2.7-1.2-4 1-1.1 2.9-.9 4 .6.7 1 1 2.1 1.2 3.4-1.3-.3-2.4-.7-4-1.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  </svg>
+</div>
+
+    <h3>Dor crônica, trauma, luto e compulsões</h3>
+
+    <p>
+      Acompanhamento de experiências como dor crônica, estresse pós-traumático, luto, compulsões, uso de substâncias e transtornos alimentares.
+    </p>
+
+    <p>
+      O trabalho busca desenvolver recursos para lidar com experiências difíceis e construir uma vida mais alinhada aos próprios valores.
+    </p>
+  </article>
+
+ 
+<div class="areas-contact">
+
+  <h3>Sua experiência não está nesta lista?</h3>
+
+  <p>
+    Cada pessoa vive sua história de uma forma única. Se a sua demanda não aparece aqui, entre em contato para conversarmos sobre o que você está buscando e como posso te acompanhar nesse processo.
+  </p>
+
+  <a class="text-link" data-whatsapp href="#">
+    Fale comigo no WhatsApp <span aria-hidden="true">↗</span>
+  </a>
+
+</div>
+
+</div>
       </div>
-    </section>    <!-- Sobre -->
-    <section class="section section-sobre" id="sobre" aria-labelledby="sobre-title">
-      <div class="sobre-panel">
-        <div class="sobre-grid">
-          <!-- Coluna Esquerda: Fotografia + Etiquetas + Indicadores -->
-          <div class="sobre-col sobre-col-foto">
-            <!-- Galho móvel - aparece antes da foto no mobile -->
-            <img src="images/galho-botanico.png" alt="" class="sobre-galho-mobile" aria-hidden="true" width="3500" height="1088">
-            
-            <div class="sobre-foto-wrapper">
-              <div class="sobre-foto-geo" aria-hidden="true"></div>
-              <img src="images/foto-profissional.png" alt="Amanda Casagrande, psicóloga clínica" class="sobre-foto" width="415" height="634" loading="lazy">
-            </div>
+    </section>
 
-            <div class="sobre-tags" aria-label="Abordagem profissional">
-              <div class="sobre-tags-row">
-                <span class="sobre-tag">PRÁTICA BASEADA EM EVIDÊNCIAS</span>
-                <span class="sobre-tag">ACOLHIMENTO</span>
-              </div>
-              <div class="sobre-tags-row">
-                <span class="sobre-tag">ESCUTA SENSÍVEL</span>
-                <span class="sobre-tag">PRESENÇA ATIVA</span>
-              </div>
-            </div>
+    <section class="about-section section-pad" id="sobre">
 
-            <div class="sobre-credenciais" aria-label="Credenciais profissionais">
-              <div class="sobre-credencial">
-                <div class="sobre-credencial-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3 20 6v5c0 5.25-3.4 8.74-8 10-4.6-1.26-8-4.75-8-10V6l8-3Z" stroke="currentColor" stroke-width="1.8"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </div>
-                <div class="sobre-credencial-text">
-                  <p class="sobre-credencial-titulo">CRP 07/40426</p>
-                  <p class="sobre-credencial-desc">Atuação ética e regular</p>
-                </div>
-              </div>
-              <div class="sobre-credencial">
-                <div class="sobre-credencial-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.35-7.5-10.2a4.5 4.5 0 0 1 7.5-3.3 4.5 4.5 0 0 1 7.5 3.3C19.5 16.65 12 21 12 21Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
-                </div>
-                <div class="sobre-credencial-text">
-                  <p class="sobre-credencial-titulo">Sigilo profissional</p>
-                  <p class="sobre-credencial-desc">Dever ético e proteção legal</p>
-                </div>
-              </div>
-            </div>
+  <div class="about-branch" aria-hidden="true">
+    <img src="assets/galho-florido.png" alt="">
+  </div>
+
+  <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-photo-frame">
+<img src="assets/foto-sobre-mim.jpeg" alt="Amanda Casagrande, psicóloga clínica">          </div>
+          <div class="about-values" aria-label="Valores profissionais">
+            <span>PRÁTICA BASEADA EM EVIDÊNCIAS</span><span>ACOLHIMENTO</span><span>ESCUTA SENSÍVEL</span><span>PRESENÇA ATIVA</span>
           </div>
+          
+<div class="about-credentials">
 
-          <!-- Coluna Direita: Elemento Botânico + Texto -->
-          <div class="sobre-col sobre-col-texto">
-            <img src="images/galho-botanico.png" alt="" class="sobre-galho" aria-hidden="true" width="3500" height="1088">
+  <div class="credential-item">
+    <div class="credential-icon">
+      <svg viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="1.5"
+           stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+        <path d="m9 12 2 2 4-4"/>
+      </svg>
+    </div>
+    <div class="credential-text">
+      <strong>CRP 07/40426</strong>
+      <small>Atuação ética e regular</small>
+    </div>
+  </div>
 
-            <div class="sobre-texto">
-              <p class="sobre-identificacao">— SOBRE MIM</p>
-              <h2 id="sobre-title" class="sobre-titulo">
-                <span class="sobre-titulo-parte">Prazer, </span>
-                <span class="sobre-titulo-destaque">Amanda.</span>
-              </h2>
-              <p class="sobre-paragrafo">Sou psicóloga clínica, formada pela Universidade Federal de Pelotas (<strong>UFPel</strong>) e especializada em Terapias Comportamentais Contextuais pelo <strong>Instituto Walner</strong>.</p>
-              <p class="sobre-paragrafo">Minha prática clínica é orientada pela integração entre conhecimento técnico, sensibilidade e atenção às particularidades de cada pessoa. Ao longo da minha experiência, frequentemente recebo relatos de pacientes que destacam meu olhar atento aos detalhes, minha sensibilidade e o cuidado com o direcionamento do processo terapêutico.</p>
-              <p class="sobre-paragrafo">Acredito que a psicoterapia precisa ser um espaço de acolhimento, mas também de construção. Por isso, valorizo uma atuação participativa e comprometida, em que a escuta esteja acompanhada de reflexões, questionamentos e estratégias que façam sentido para a realidade de cada pessoa.</p>
-              <p class="sobre-paragrafo">Mais do que oferecer um espaço para falar sobre o que acontece, busco proporcionar um acompanhamento conduzido com intencionalidade, no qual cada encontro tenha propósito e possa contribuir para ampliar a compreensão sobre si, desenvolver novos recursos e construir mudanças possíveis.</p>
-            </div>
-          </div>
+  <div class="credential-item">
+    <div class="credential-icon">
+      <svg viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="1.5"
+           stroke-linecap="round" stroke-linejoin="round">
+        <rect x="5" y="10" width="14" height="12" rx="2"/>
+        <path d="M8 10V6a4 4 0 0 1 8 0v4"/>
+        <circle cx="12" cy="15" r="1.4"/>
+        <path d="M12 16.4v2.6"/>
+      </svg>
+    </div>
+    <div class="credential-text">
+      <strong>Sigilo profissional</strong>
+      <small>Dever ético e proteção legal</small>
+    </div>
+  </div>
+
+</div>
+
+          <span class="about-decoration" aria-hidden="true">✳</span>
+        </div>
+        <div class="about-copy reveal reveal-delay">
+
+  <span class="eyebrow">SOBRE MIM</span>
+  <h2>Prazer, <em>Amanda.</em></h2>
+          
+          <p class="about-lead">Sou psicóloga clínica, formada pela <strong>Universidade Federal de Pelotas (UFPel)</strong> e especializada em Terapias Comportamentais Contextuais pelo <strong>Instituto Walner</strong>.</p>
+          <p>Minha prática clínica é orientada pela integração entre conhecimento técnico, sensibilidade e atenção às particularidades de cada pessoa. Ao longo da minha experiência, frequentemente recebo relatos de pacientes que destacam meu olhar atento aos detalhes, minha sensibilidade e o cuidado com o direcionamento do processo terapêutico.</p>
+          <p>Acredito que a psicoterapia precisa ser um espaço de acolhimento, mas também de construção. Por isso, valorizo uma atuação participativa e comprometida, em que a escuta esteja acompanhada de reflexões, questionamentos e estratégias que façam sentido para a realidade de cada pessoa.</p>
+          <p>Mais do que oferecer um espaço para falar sobre o que acontece, busco proporcionar um acompanhamento conduzido com intencionalidade, no qual cada encontro tenha propósito e possa contribuir para ampliar a compreensão sobre si, desenvolver novos recursos e construir mudanças possíveis.</p>
         </div>
       </div>
     </section>
 
-    <!-- Como funciona -->
-    <section class="section section-soft" id="como-funciona" aria-labelledby="como-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Como funciona</p>
-          <h2 id="como-title">Começar é mais simples <em>do que parece</em></h2>
-          <p class="section-lead">Dar o primeiro passo pode gerar dúvidas. Por isso, o processo é claro e acolhedor desde o início.</p>
-        </div>
+    
 
-        <div class="steps-grid">
-          <div class="step">
-            <div class="step-num">01</div>
-            <h3>Primeiro contato</h3>
-            <p>Você me chama pelo WhatsApp e tiramos as dúvidas iniciais. É um momento leve, sem compromisso, para você entender como funciona o atendimento.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">02</div>
-            <h3>Conversa inicial</h3>
-            <p>Na primeira sessão, ouvimos juntos o que te trouxe até aqui, suas expectativas e o que você gostaria de trabalhar ao longo do processo.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">03</div>
-            <h3>Plano terapêutico</h3>
-            <p>Combinamos a frequência, o formato (presencial ou online) e os objetivos do acompanhamento, sempre respeitando o seu momento e a sua disponibilidade.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">04</div>
-            <h3>Acompanhamento contínuo</h3>
-            <p>As sessões acontecem em um espaço de escuta e confiança, com continuidade e cuidado, para que você avance no seu próprio ritmo.</p>
-          </div>
-        </div>
+<section class="process-section section-pad" id="processo">
+  <div class="container process-layout">
 
-        <div class="formats-banner">
-          <div class="format-item">
-            <span class="format-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 10.5 12 3l9 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M5.5 9.8V21h13V9.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </span>
-            <div>
-              <p class="format-title">Presencial</p>
-              <p class="format-desc">Em consultório acolhedor em Pelotas/RS</p>
-            </div>
-          </div>
-          <div class="format-divider" aria-hidden="true"></div>
-          <div class="format-item">
-            <span class="format-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="m17 9 4-2v8l-4-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <div>
-              <p class="format-title">Online</p>
-              <p class="format-desc">Atendimento por videochamada, onde você estiver</p>
-            </div>
-          </div>
-          <div class="format-divider" aria-hidden="true"></div>
-          <div class="format-item">
-            <span class="format-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="5" y="4" width="14" height="17" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M9 2v4M15 2v4M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </span>
-            <div>
-              <p class="format-title">Com hora marcada</p>
-              <p class="format-desc">Horários combinados de acordo com a sua rotina</p>
-            </div>
-          </div>
-        </div>
+    <div class="process-copy reveal">
+
+      <span class="eyebrow">COMO FUNCIONA</span>
+
+      <h2>
+        <span>Começar é mais <em>simples</em></span><br>
+        do que parece.
+      </h2>
+
+      <p class="process-intro">
+        Dar o primeiro passo pode gerar dúvidas.
+        Por isso, o processo é claro e acolhedor desde o início.
+      </p>
+
+      <div class="steps-grid">
+
+        <article class="step">
+          <span class="step-no">01</span>
+          <div class="step-rule"></div>
+          <h3>Primeiro contato</h3>
+          <p>Você me chama pelo WhatsApp e tiramos as dúvidas iniciais. É um momento leve, sem compromisso, para você entender como funciona o atendimento.</p>
+        </article>
+
+        <article class="step">
+          <span class="step-no">02</span>
+          <div class="step-rule"></div>
+          <h3>Conversa inicial</h3>
+          <p>Na primeira sessão, ouvimos juntos o que te trouxe até aqui, suas expectativas e o que você gostaria de trabalhar ao longo do processo.</p>
+        </article>
+
+        <article class="step">
+          <span class="step-no">03</span>
+          <div class="step-rule"></div>
+          <h3>Plano terapêutico</h3>
+          <p>Combinamos a frequência, o formato (presencial ou online) e os objetivos do acompanhamento, respeitando seu momento e disponibilidade.</p>
+        </article>
+
+        <article class="step">
+          <span class="step-no">04</span>
+          <div class="step-rule"></div>
+          <h3>Acompanhamento contínuo</h3>
+          <p>As sessões acontecem em um espaço de escuta e confiança, com continuidade e cuidado, para que você avance no seu próprio ritmo.</p>
+        </article>
+
       </div>
-    </section>
-    <!-- Espaço -->
-    <section class="section" id="espaco" aria-labelledby="espaco-title">
+
+    </div>
+
+    <div class="process-visual reveal reveal-delay">
+
+      <img
+        src="assets/amanda-passando-quadro.jpeg"
+        alt="Amanda em frente a um quadro"
+        class="process-photo"
+      >
+
+    </div>
+
+  </div>
+</section>
+
+    <section class="space-section section-pad" id="espaco">
       <div class="container space-grid">
-        <div class="space-content">
-          <p class="eyebrow">O espaço</p>
-          <h2 id="espaco-title">Um ambiente pensado para você se sentir <em>à vontade</em></h2>
-          <p class="section-lead">
-            O consultório foi preparado para ser um lugar tranquilo, reservado e
-            confortável. Um ambiente onde você pode falar com liberdade, no seu tempo,
-            com privacidade e acolhimento.
-          </p>
-          <ul class="check-list">
-            <li>
-              <span class="check" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span>Ambiente reservado e silencioso</span>
-            </li>
-            <li>
-              <span class="check" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span>Localização de fácil acesso em Pelotas</span>
-            </li>
-            <li>
-              <span class="check" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span>Sigilo e privacidade em todas as etapas</span>
-            </li>
-            <li>
-              <span class="check" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span>Opção de atendimento online com a mesma dedicação</span>
-            </li>
+        <div class="space-copy reveal">
+          <span class="eyebrow">O ESPAÇO</span>
+          <h2>Ambiente pensado para você se sentir <em>à vontade</em>.</h2>
+          <p>O consultório foi preparado para ser um lugar tranquilo, reservado e confortável. Um ambiente onde você pode falar com liberdade, no seu tempo, com privacidade e acolhimento.</p>
+          <ul class="feature-list">
+            <li><span>✓</span> Ambiente reservado e silencioso</li>
+            <li><span>✓</span> Localização de fácil acesso em Pelotas</li>
+            <li><span>✓</span> Sigilo e privacidade em todas as etapas</li>
+            <li><span>✓</span> Opção de atendimento online</li>
           </ul>
-          <p class="space-address">
-            <svg class="addr-pin" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-6-5.1-6-10a6 6 0 1 1 12 0c0 4.9-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
-            <a class="space-address-link" href="https://www.google.com/maps/dir/?api=1&destination=Avenida+Santos+Dummont+666,+Pelotas,+RS,+Brasil" target="_blank" rel="noopener noreferrer" title="Abrir rota no Google Maps">Avenida Santos Dummont, 666 · Pelotas/RS</a>
-          </p>
-        </div>
-
-        <div class="space-gallery">
-          <figure class="space-photo space-photo-a">
-            <img src="images/espaco-consultorio.webp" alt="Foto do consultório de psicologia" width="1200" height="900" loading="lazy">
-          </figure>
-          <figure class="space-photo space-photo-b">
-            <img src="images/espaco-detalhe.webp" alt="Detalhe do consultório de psicologia" width="900" height="1200" loading="lazy">
-          </figure>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- FAQ -->
-    <section class="section" id="duvidas" aria-labelledby="duvidas-title">
-      <div class="container faq-layout">
-        <div class="faq-intro">
-          <p class="eyebrow">Dúvidas frequentes</p>
-          <h2 id="duvidas-title">Perguntas que costumam <em>aparecer</em></h2>
-          <p class="section-lead">É normal ter dúvidas antes de começar. Se a sua não estiver aqui, fico à disposição para conversar.</p>
-          <a class="btn btn-outline" href="https://wa.me/5551992592619?text=Ol%C3%A1%2C%20Amanda!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20atendimento." target="_blank" rel="noopener noreferrer">Tirar uma dúvida</a>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>Como funciona a primeira sessão?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>A primeira sessão é um momento de conversa e acolhimento. Você pode falar sobre o que te trouxe até aqui, suas expectativas e tirar dúvidas sobre o processo. A partir disso, combinamos juntos os próximos passos.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>Quanto tempo dura cada sessão?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>As sessões têm duração aproximada de 50 minutos. A frequência (semanal ou quinzenal, por exemplo) é definida de acordo com a sua necessidade e disponibilidade.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>O atendimento online funciona mesmo?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Sim. A terapia online é realizada por videochamada, com o mesmo cuidado, sigilo e compromisso ético do atendimento presencial. É uma opção prática para quem tem rotina corrida ou mora em outra cidade.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>Como sei se preciso de terapia?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Você não precisa estar em um momento extremo para buscar terapia. Se algo tem causado sofrimento, dúvidas, desconforto ou se você simplesmente deseja se conhecer melhor, a psicoterapia pode ajudar.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>O que é dito na sessão é sigiloso?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Sim. O sigilo é um princípio fundamental da psicologia e está previsto no Código de Ética Profissional. Tudo o que é compartilhado em sessão é tratado com confidencialidade e respeito.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>Qual o valor da sessão e como funciona o pagamento?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Os valores e as formas de pagamento são combinados diretamente no contato inicial, de forma transparente. Fale comigo no WhatsApp e conversaremos sobre as opções disponíveis.</p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA / Contato -->
-    <section class="section cta-section" id="contato" aria-labelledby="contato-title">
-      <div class="container">
-        <div class="cta-main">
-          <div class="cta-copy">
-            <p class="eyebrow">Vamos conversar?</p>
-            <h2 id="contato-title">Cuidar de você pode começar com <em>uma mensagem</em></h2>
-            <p class="cta-lead">
-              Se você sente que é hora de olhar para si com mais carinho, estou aqui para
-              te ouvir. Entre em contato e agende uma conversa inicial — sem pressa, no seu tempo.
-            </p>
-            <div class="cta-actions">
-              <a class="btn btn-primary" href="https://wa.me/5551992592619?text=Ol%C3%A1%2C%20Amanda!%20Gostaria%20de%20agendar%20uma%20conversa%20inicial." target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 20l1-4.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Agendar pelo WhatsApp
-              </a>
-            </div>
-          </div>
-
-          <figure class="cta-portrait">
-            <div class="cta-portrait-frame about-photo-frame">
-              <img src="images/amanda-contato.webp" alt="Retrato profissional de Amanda Casagrande, psicóloga" class="about-photo" width="800" height="1000" loading="lazy">
-            </div>
-            <div class="about-badge">
-              <p class="portrait-note-name">Amanda Casagrande</p>
-              <p class="portrait-note-crp">Psicóloga | CRP 07/40426</p>
-            </div>
-          </figure>
-        </div>
-    </section>
-
-  </main>
-
-  <!-- Contact Section -->
-  <section class="contact-section" id="contato" aria-labelledby="contato-title">
-    <div class="contact-container">
-      <div class="contact-grid">
-        <!-- Coluna Esquerda: Informações de Contato -->
-        <div class="contact-info">
-          <div class="contact-label-row">
-            <span class="contact-label-line" aria-hidden="true"></span>
-            <span class="contact-label-text">CONTATO</span>
-          </div>
-          
-          <h2 id="contato-title" class="contact-title">
-            <span class="contact-title-regular">Vamos</span>
-            <span class="contact-title-italic">conversar?</span>
-          </h2>
-          
-          <p class="contact-intro">
-            Preencha o formulário e a sua mensagem chega pronta no meu WhatsApp. Se preferir, fale direto pelos canais abaixo.
-          </p>
-          
-          <div class="contact-channels">
-            <a href="https://wa.me/5553999815861?text=Ol%C3%A1%2C%20Amanda!%20Gostaria%20de%20agendar%20uma%20conversa." class="contact-channel" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp: (53) 99981-5861">
-              <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <path fill="currentColor" d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-              </svg>
-              <span>(53) 99981-5861</span>
-            </a>
-            
-            <a href="https://www.instagram.com/psiamandacasag" class="contact-channel" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @psiamandacasag">
-              <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="1.5"/>
-                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
-              </svg>
-              <span>@psiamandacasag</span>
-            </a>
-            
-            <a href="mailto:contato@psicologamandacasagrande.com.br" class="contact-channel" aria-label="E-mail: contato@psicologamandacasagrande.com.br">
-              <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                <polyline fill="none" stroke="currentColor" stroke-width="1.5" points="22,6 12,13 2,6"/>
-              </svg>
-              <span>contato@psicologamandacasagrande.com.br</span>
-            </a>
-          </div>
-          
-          <address class="contact-address">
-            <p>Rua Santos Dummont, 666</p>
-            <p>Pelotas, RS · Atendimento presencial e on-line</p>
-          </address>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Santos+Dumont+666+Pelotas+RS" target="_blank" rel="noopener">Ver localização <span aria-hidden="true">↗</span></a>
         </div>
         
-        <!-- Coluna Direita: Formulário -->
-        <div class="contact-form-wrapper">
-          <form class="contact-form" id="contactForm" novalidate>
-            <div class="form-group">
-              <label for="nome" class="form-label">NOME</label>
-              <input type="text" id="nome" name="nome" class="form-input" required aria-required="true" autocomplete="name">
-              <span class="form-underline" aria-hidden="true"></span>
-              <span class="form-error" aria-live="polite"></span>
-            </div>
-            
-            <div class="form-group">
-              <label for="email" class="form-label">E-MAIL</label>
-              <input type="email" id="email" name="email" class="form-input" required aria-required="true" autocomplete="email">
-              <span class="form-underline" aria-hidden="true"></span>
-              <span class="form-error" aria-live="polite"></span>
-            </div>
-            
-            <div class="form-group">
-              <label for="celular" class="form-label">CELULAR COM DDD</label>
-              <input type="tel" id="celular" name="celular" class="form-input" required aria-required="true" placeholder="(53) 99999-9999" autocomplete="tel" inputmode="tel">
-              <span class="form-underline" aria-hidden="true"></span>
-              <span class="form-error" aria-live="polite"></span>
-            </div>
-            
-            <div class="form-group">
-              <label for="mensagem" class="form-label">MENSAGEM</label>
-              <textarea id="mensagem" name="mensagem" class="form-textarea" placeholder="Conte brevemente o que você procura" rows="5"></textarea>
-              <span class="form-underline" aria-hidden="true"></span>
-              <span class="form-error" aria-live="polite"></span>
-            </div>
-            
-            <div class="form-consent">
-              <input type="checkbox" id="consent" name="consent" class="form-checkbox" required aria-required="true">
-              <label for="consent" class="form-consent-label">
-                Li e concordo com a <a href="/politica-de-privacidade" class="privacy-link">Política de Privacidade</a>. Meus dados serão usados apenas para responder a este contato.
-              </label>
-              <span class="form-error" aria-live="polite"></span>
-            </div>
-            
-            <button type="submit" class="form-submit">
-              <svg class="submit-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <path fill="currentColor" d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-              </svg>
-              ENVIAR PELO WHATSAPP
-            </button>
-          </form>
+<div class="space-gallery reveal reveal-delay">
+
+  <img class="space-main-img"
+       src="assets/consultorio-1.jpeg"
+       alt="Vista geral do consultório">
+
+  <img class="space-top-img"
+       src="assets/consultorio-3.jpeg"
+       alt="Outro ângulo do consultório">
+
+  <img class="space-detail-img"
+       src="assets/consultorio-2.jpeg"
+       alt="Detalhe do ambiente do consultório">
+
+</div>
+
+      </div>
+    </section>
+
+   
+<!-- DÚVIDAS FREQUENTES -->
+
+<section class="faq-section section-pad" id="duvidas">
+  <div class="container faq-grid">
+
+    <div class="faq-intro reveal">
+
+      <span class="eyebrow">DÚVIDAS FREQUENTES</span>
+
+      <h2><em>Perguntas</em> que costumam aparecer.</h2>
+
+      <p>
+        É normal ter dúvidas antes de começar.
+        Se a sua não estiver aqui, fico à disposição
+        para conversar.
+      </p>
+
+      <a class="button button-dark faq-whatsapp"
+         href="https://wa.me/5551992592619?text=Ol%C3%A1%20Amanda%2C%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20com%20voc%C3%AA"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        Tirar uma dúvida <span aria-hidden="true">↗</span>
+
+      </a>
+
+    </div>
+
+    <div class="faq-list reveal reveal-delay">
+
+      <!-- PERGUNTA 01 -->
+
+      <details class="faq-item">
+        <summary>
+          Preciso saber exatamente o que quero trabalhar na terapia?
+          <span></span>
+        </summary>
+
+        <p>
+          Não. Você não precisa chegar com todas as respostas
+          ou saber exatamente como explicar o que está vivendo.
+          A psicoterapia também é um espaço para compreender
+          suas experiências, identificar suas necessidades e
+          construir objetivos em conjunto.
+        </p>
+      </details>
+
+      <!-- PERGUNTA 02 -->
+
+      <details class="faq-item">
+        <summary>
+          E se eu tiver dificuldade para falar sobre o que sinto?
+          <span></span>
+        </summary>
+
+        <p>
+          Você não precisa chegar à terapia sabendo nomear
+          ou explicar tudo o que sente. Parte do processo
+          terapêutico consiste justamente em desenvolver
+          essa compreensão. Respeito o seu tempo e utilizo
+          perguntas, reflexões e recursos que auxiliam na
+          expressão e na organização das suas experiências.
+        </p>
+      </details>
+
+      <!-- PERGUNTA 03 -->
+
+      <details class="faq-item">
+        <summary>
+          Como é a sua forma de conduzir as sessões?
+          <span></span>
+        </summary>
+
+        <p>
+          Minha atuação une escuta sensível, conhecimento
+          técnico e direcionamento prático. Valorizo uma
+          presença ativa durante os encontros, propondo
+          reflexões, questionamentos e estratégias que
+          contribuam para a compreensão das suas experiências
+          e para a construção de mudanças possíveis.
+        </p>
+      </details>
+
+      <!-- PERGUNTA 04 -->
+
+      <details class="faq-item">
+        <summary>
+          O que são as Terapias Comportamentais Contextuais?
+          <span></span>
+        </summary>
+
+        <p>
+          São abordagens fundamentadas em evidências
+          científicas que buscam compreender o comportamento
+          humano considerando o contexto em que ele acontece.
+          O trabalho envolve desenvolver recursos para lidar
+          com pensamentos, emoções e experiências difíceis,
+          ampliando as possibilidades de ação e favorecendo
+          uma vida mais alinhada aos seus valores pessoais.
+        </p>
+      </details>
+      
+      <!-- PERGUNTA 06 -->
+
+      <details class="faq-item">
+        <summary>
+          Por que algumas experiências com a psicoterapia
+          “não trazem resultados”?
+          <span></span>
+        </summary>
+
+        <p>
+          A efetividade da psicoterapia envolve diferentes
+          fatores, como a qualidade do vínculo terapêutico,
+          a adequação da abordagem às necessidades da pessoa,
+          a clareza dos objetivos, o direcionamento das sessões
+          e as circunstâncias de vida.
+        </p>
+
+        <p>
+          Uma experiência anterior pouco satisfatória não
+          significa que a psicoterapia não possa contribuir
+          para a sua vida. Na minha prática, valorizo uma
+          atuação participativa, que une acolhimento,
+          reflexão e estratégias concretas, com atenção
+          contínua ao desenvolvimento do processo terapêutico.
+        </p>
+      </details>
+
+      <!-- PERGUNTA 07 -->
+
+      <details class="faq-item">
+        <summary>
+          Quanto tempo dura um acompanhamento psicológico?
+          <span></span>
+        </summary>
+
+        <p>
+          Não existe um prazo único. A duração do acompanhamento
+          depende das suas necessidades, dos objetivos
+          terapêuticos e do desenvolvimento do processo.
+          Ao longo das sessões, avaliamos juntos as mudanças
+          percebidas e a necessidade de continuidade do
+          acompanhamento.
+        </p>
+      </details>
+
+      <!-- PERGUNTA 08 -->
+
+      <details class="faq-item">
+        <summary>
+          Qual é a duração e a frequência das sessões?
+          <span></span>
+        </summary>
+
+        <p>
+          As sessões têm duração aproximada de 50 minutos.
+          A frequência é definida de acordo com as suas
+          necessidades, os objetivos do acompanhamento e
+          a sua disponibilidade.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- INSTAGRAM — CARROSSEL PERSONALIZADO -->
+
+<section class="instagram-section section-pad" id="instagram">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">ALÉM DO CONSULTÓRIO</span>
+
+      <h2>Reflexões que fazem parte do <em>cotidiano.</em></h2>
+
+      <p>
+        Conteúdos sobre psicologia, saúde emocional
+        e novas perspectivas para o dia a dia.
+      </p>
+    </div>
+
+    <div class="custom-instagram reveal">
+
+      <!-- PERFIL -->
+
+      <div class="ig-profile">
+
+        <a href="https://www.instagram.com/psiamandacasag/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <img class="ig-avatar"
+               src="assets/instagram/perfil.jpg"
+               alt="Perfil de Amanda Casagrande">
+        </a>
+
+        <div class="ig-profile-info">
+
+          <a class="ig-username"
+             href="https://www.instagram.com/psiamandacasag/"
+             target="_blank"
+             rel="noopener noreferrer">
+            psiamandacasag
+          </a>
+
+          <strong>Amanda Casagrande | Psicóloga</strong>
+
+          <p>Psicologia clínica · Pelotas/RS · ACT e DBT</p>
+
+        </div>
+
+        <a class="ig-follow"
+           href="https://www.instagram.com/psiamandacasag/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <svg viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.8"
+               aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/>
+          </svg>
+
+          Seguir
+
+        </a>
+
+      </div>
+
+      <!-- CARROSSEL -->
+
+      <div class="ig-carousel">
+
+        <button class="ig-arrow ig-prev"
+                type="button"
+                aria-label="Publicação anterior">
+          &#10094;
+        </button>
+
+        <div class="ig-track" id="ig-track"></div>
+
+        <button class="ig-arrow ig-next"
+                type="button"
+                aria-label="Próxima publicação">
+          &#10095;
+        </button>
+
+      </div>
+
+      <div class="ig-dots" id="ig-dots"></div>
+
+    </div>
+
+  </div>
+</section>
+    
+<section class="contact-banner">
+  <div class="container contact-banner-inner reveal">
+
+    <div class="invite-copy">
+
+      <span class="eyebrow">UM CONVITE AO CUIDADO</span>
+
+      <h2>
+        Cuidar de você pode começar com
+        <em>uma mensagem.</em>
+      </h2>
+
+      <p>
+        Entre em contato e agende uma conversa inicial —
+        sem pressa, no seu tempo.
+      </p>
+
+    </div>
+
+    <div class="invite-conversation">
+
+      <div class="invite-bubble">
+
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+          <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+        </svg>
+
+        Como posso te ajudar?
+
+        <span class="bubble-rays" aria-hidden="true">
+          <i></i>
+          <i></i>
+          <i></i>
+        </span>
+
+      </div>
+
+      <a class="button button-light invite-whatsapp"
+         data-whatsapp href="#">
+
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16.04 3.2A12.7 12.7 0 0 0 5.1 22.35L3.4 28.6l6.4-1.68A12.7 12.7 0 1 0 16.04 3.2Zm0 23.1c-2 0-3.96-.54-5.66-1.57l-.4-.24-3.8 1 1.02-3.7-.26-.42a10.4 10.4 0 1 1 9.1 4.93Zm5.72-7.8c-.31-.16-1.84-.91-2.12-1.02-.28-.1-.49-.16-.7.16-.2.31-.8 1.02-.98 1.23-.18.2-.36.23-.67.08-.31-.16-1.31-.48-2.5-1.52-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.15-.18.2-.31.31-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.6-.52-.55-.7-.55h-.6c-.2 0-.54.08-.82.39-.28.31-1.08 1.06-1.08 2.58s1.1 2.99 1.25 3.2c.15.2 2.17 3.31 5.25 4.64.73.31 1.3.5 1.74.64.73.23 1.4.2 1.93.12.59-.09 1.84-.75 2.1-1.47.26-.72.26-1.34.18-1.47-.08-.13-.28-.2-.59-.36Z"/>
+        </svg>
+
+        Conversar pelo WhatsApp
+
+        <span aria-hidden="true">→</span>
+
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+
+<section class="location-section section-pad" id="contato">
+  <div class="container location-grid">
+
+    <div class="location-copy reveal">
+      <span class="eyebrow">LOCALIZAÇÃO</span>
+
+<h2>
+  <span>Atendimento presencial</span><br>
+  em <em>Pelotas.</em>
+</h2>
+
+      <p>
+        Um espaço reservado para o cuidado com a sua
+        saúde emocional, onde cada encontro acontece
+        com privacidade, conforto e acolhimento.
+      </p>
+
+      <p>
+        Os atendimentos presenciais são realizados
+        com agendamento prévio, em Pelotas/RS.
+      </p>
+
+      <div class="location-address">
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12S4 16 4 10
+                   a8 8 0 1 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+
+        <div>
+          <strong>Pelotas · Rio Grande do Sul</strong>
+          <small>Endereço a ser informado.</small>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- Floating WhatsApp -->
-  <a class="wa-float" href="https://wa.me/5551992592619?text=Ol%C3%A1%2C%20Amanda!%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">
-    <svg class="wa-float-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-      <path fill="currentColor" d="M16 3C9.373 3 4 8.149 4 14.5c0 2.177.646 4.216 1.77 5.954L4.6 28.5l8.27-1.997A12.9 12.9 0 0 0 16 26c6.627 0 12-5.149 12-11.5S22.627 3 16 3zm0 21.05c-1.17 0-2.317-.196-3.406-.58l-.77-.27-4.91 1.185 1.28-4.55-.315-.74A8.86 8.86 0 0 1 6.95 14.5c0-4.933 4.06-8.95 9.05-8.95 4.99 0 9.05 4.017 9.05 8.95 0 4.932-4.06 8.95-9.05 8.95zm4.97-6.69c-.272-.133-1.61-.782-1.86-.87-.25-.09-.432-.133-.614.133-.182.266-.704.87-.863 1.048-.16.178-.318.2-.59.067-.272-.133-1.148-.414-2.186-1.32-.808-.705-1.353-1.575-1.512-1.841-.159-.266-.017-.41.119-.543.122-.119.272-.311.409-.466.136-.155.182-.266.272-.444.091-.178.046-.333-.023-.466-.068-.133-.614-1.45-.841-1.986-.222-.533-.448-.46-.614-.469l-.523-.009c-.182 0-.477.067-.727.333-.25.266-.954.915-.954 2.231 0 1.316.977 2.588 1.113 2.766.136.178 1.923 2.9 4.66 4.067.651.276 1.16.44 1.557.564.654.204 1.25.175 1.72.106.525-.077 1.61-.646 1.838-1.27.227-.625.227-1.16.159-1.271-.068-.111-.25-.178-.522-.311z"/>
-    </svg>
+    <div class="location-map-wrap reveal reveal-delay">
+      <iframe
+        class="location-map"
+        src="https://maps.google.com/maps?q=Pelotas%2C%20RS%2C%20Brasil&z=13&hl=pt-BR&output=embed"
+        title="Mapa da cidade de Pelotas"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+  </main>
+
+  
+<footer class="site-footer">
+
+  <div class="container footer-top">
+
+    <a class="brand brand-footer" href="#topo">
+
+      <img
+        src="assets/logo-rodape.png"
+        alt="Logo Amanda Casagrande"
+        class="footer-logo">
+
+      <span class="brand-name">
+        Amanda Casagrande
+        <small>PSICÓLOGA CLÍNICA</small>
+      </span>
+
+    </a>
+
+    <a class="back-top" href="#inicio">
+      Voltar ao início
+      <span aria-hidden="true">↑</span>
+    </a>
+
+  </div>
+
+  <div class="container footer-bottom">
+
+    <span>© <span id="year"></span> Amanda Casagrande · CRP 07/40426</span>
+
+    <span>Pelotas/RS</span>
+
+  </div>
+
+</footer>
+
+  <a class="floating-whatsapp" data-whatsapp href="#" aria-label="Conversar pelo WhatsApp" title="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3.2A12.7 12.7 0 0 0 5.1 22.35L3.4 28.6l6.4-1.68A12.7 12.7 0 1 0 16.04 3.2Zm0 23.1c-2 0-3.96-.54-5.66-1.57l-.4-.24-3.8 1 1.02-3.7-.26-.42a10.4 10.4 0 1 1 9.1 4.93Zm5.72-7.8c-.31-.16-1.84-.91-2.12-1.02-.28-.1-.49-.16-.7.16-.2.31-.8 1.02-.98 1.23-.18.2-.36.23-.67.08-.31-.16-1.31-.48-2.5-1.52-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.15-.18.2-.31.31-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.6-.5-.52-.7-.53h-.6c-.2 0-.54.08-.82.39-.28.31-1.08 1.06-1.08 2.58s1.1 2.99 1.25 3.2c.15.2 2.17 3.31 5.25 4.64.73.31 1.3.5 1.74.64.73.23 1.4.2 1.93.12.59-.09 1.84-.75 2.1-1.47.26-.72.26-1.34.18-1.47-.08-.13-.28-.2-.59-.36Z"/></svg>
   </a>
-
-  <script src="script.js"></script>
 </body>
 </html>
